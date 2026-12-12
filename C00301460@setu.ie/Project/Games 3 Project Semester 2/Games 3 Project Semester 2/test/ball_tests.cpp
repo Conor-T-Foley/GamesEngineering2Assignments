@@ -1,6 +1,6 @@
 #include <gtest/gtest.h>
 #include "Ball.h"
-
+#include "Level.h"
 
 TEST(Ball, StartShotMakesBallMove)
 {
@@ -121,3 +121,23 @@ TEST(Ball, ZeroPowerShotStaysInStartingPosition)
     EXPECT_FLOAT_EQ(995.0f, ball.getPosition().x);
     EXPECT_FLOAT_EQ(980.0f, ball.getPosition().y);
 }
+
+TEST(Ball, ResetBallReturnsTheBallToTheTeebox)
+{
+    Level level;
+    level.loadLevelDataFromFile("test/levelElements/reset_test.yaml");
+
+    // Teebox at (200,300) + half its size 60x40 for center
+    sf::Vector2f teeBoxPos = level.getTeeBoxPosition();
+    ASSERT_FLOAT_EQ(230.0f, teeBoxPos.x);
+    ASSERT_FLOAT_EQ(320.0f, teeBoxPos.y);
+
+    Ball ball;
+    ball.stopBallAtPosition({700.0f,700.0f});
+
+    ball.resetBall();
+
+    EXPECT_FLOAT_EQ(teeBoxPos.x, ball.getPosition().x);
+    EXPECT_FLOAT_EQ(teeBoxPos.y, ball.getPosition().y);
+}
+
