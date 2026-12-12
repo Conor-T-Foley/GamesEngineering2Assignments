@@ -60,7 +60,7 @@ TEST(Ball, MediumPowerShotLandsWhereExpected)
 
     // Target, shotpower, physics
     ball.startShot(sf::Vector2f(990.0f, 600.0f), 0.6f, driverPhysics); 
-    // For shot power, anyting <0.5 is low power, >= 0.5 <= 0.8 is meduim and >0.8 is full power
+    // For shot power, anyting <=0.5 is low power, > 0.5 <= 0.8 is meduim and >0.8 is full power
     // Formula for landing spot is targetAfterPower = start + (target - start) * power
     // Ball start pos is (995, 980), the target is (990, 600), the power is 0.6
     // The landing spot for this test should be (992,752)
@@ -84,7 +84,7 @@ TEST(Ball, LowPowerShotLandsWhereExpected)
 
     // Target, shotpower, physics
     ball.startShot(sf::Vector2f(990.0f, 600.0f), 0.3f, driverPhysics); 
-    // For shot power, anyting <0.5 is low power, >= 0.5 <= 0.8 is meduim and >0.8 is full power
+    // For shot power, anyting <=0.5 is low power, > 0.5 <= 0.8 is meduim and >0.8 is full power
     // Formula for landing spot is targetAfterPower = start + (target - start) * power
     // Ball start pos is (995, 980), the target is (990, 600), the power is 0.3
     // The landing spot for this test should be (993.5, 866)
@@ -97,4 +97,27 @@ TEST(Ball, LowPowerShotLandsWhereExpected)
     EXPECT_FLOAT_EQ(993.5f, ball.getPosition().x);
     EXPECT_FLOAT_EQ(866.0f, ball.getPosition().y);
 
+}
+
+TEST(Ball, DoesAZeroPowerShotStayInStartingPosition)
+{
+    Ball ball;
+
+    // maxBounces, bounceDampening, rollFriction, maxBounceHeight
+    BallPhysics driverPhysics{2, 0.25f, 0.99f, 150.0f};
+
+    // Target, shotpower, physics
+    ball.startShot(sf::Vector2f(990.0f, 600.0f), 0.0f, driverPhysics); 
+    // For shot power, anyting <=0.5 is low power, > 0.5 <= 0.8 is meduim and >0.8 is full power
+    // Formula for landing spot is targetAfterPower = start + (target - start) * power
+    // Ball start pos is (995, 980), the target is (990, 600), the power is 0.0
+    // The ball shouldnt move and stay at (995, 980)
+
+    while (ball.isBallMoving())
+    {
+        ball.updateBall(sf::seconds(1.0f / 60.0f));
+    }
+
+    EXPECT_FLOAT_EQ(995.0f, ball.getPosition().x);
+    EXPECT_FLOAT_EQ(980.0f, ball.getPosition().y);
 }
