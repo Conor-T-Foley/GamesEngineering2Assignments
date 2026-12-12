@@ -1,0 +1,14 @@
+# ninja log v7
+17	41	8161975210236652	C:/Users/Conor/Desktop/GamesEngineering2Assignments/C00301460@setu.ie/Lab08/student_starter/build/CMakeFiles/cmake.verify_globs	baa5fcd8a0419a7a
+46	110	8161975210532649	CMakeFiles/hvac_controller.dir/src/hvac_controller.cpp.obj	15b27e966d3e4266
+111	298	8161975211172884	libhvac_controller.a	c726a963ce52abb4
+54	401	8161975210612656	CMakeFiles/hvac_cli.dir/src/hvac_cli.cpp.obj	873e9bee7e76aa58
+403	532	8161975214098412	hvac_cli.exe	952beaf2f22543c9
+62	927	8161975210692668	_deps/googletest-build/googletest/CMakeFiles/gtest_main.dir/src/gtest_main.cc.obj	c263ac4505c54f
+58	1145	8161975210642666	_deps/googletest-build/googlemock/CMakeFiles/gmock_main.dir/src/gmock_main.cc.obj	51be80f648f39857
+49	1844	8161975210562654	_deps/googletest-build/googlemock/CMakeFiles/gmock.dir/src/gmock-all.cc.obj	1f31b97629a272d
+42	4211	8161975210496705	_deps/googletest-build/googletest/CMakeFiles/gtest.dir/src/gtest-all.cc.obj	1e8d8126498e7c0f
+4213	4355	8161975252197026	lib/libgtest.a	2dcec27ea8478b8d
+4362	4445	8161975253692624	lib/libgtest_main.a	7acfdd8e9515dae0
+4355	4459	8161975253622608	lib/libgmock.a	5b35e7b29991e6d5
+4459	4539	8161975254657993	lib/libgmock_main.a	ae719fb906c32461

@@ -1,0 +1,83 @@
+hole:
+  position:
+    - 1610
+    - 208
+  radius: 5
+
+green:
+  position:
+    - 1556
+    - 201
+  radius: 80
+  scale:
+    - 1
+    - 1
+  rotation: 0
+
+teebox:
+  position:
+    - 41
+    - 494
+  rotation: 90.0001
+
+trees:
+  - position:
+      - 1207
+      - 198
+    scale:
+      - 1.5
+      - 1.5
+  - position:
+      - 1244
+      - 230
+    scale:
+      - 1.5
+      - 1.5
+  - position:
+      - 1282
+      - 276
+    scale:
+      - 1.5
+      - 1.5
+
+bunkers:
+  - position:
+      - 951
+      - 542
+    scale:
+      - 2
+      - 1
+    rotation: 284
+  - position:
+      - 1433
+      - 220
+    scale:
+      - 2
+      - 0.7
+    rotation: 63
+
+water_hazards:
+  - position:
+      - 931
+      - 321
+    scale:
+      - 2.7
+      - 1
+    rotation: 340
+
+fairways:
+  - position:
+      - 541
+      - 483
+    scale:
+      - 0.6
+      - 1
+    rotation: 90.0001
+  - position:
+      - 1041
+      - 418
+    scale:
+      - 0.6
+      - 0.5
+    rotation: 68
+
