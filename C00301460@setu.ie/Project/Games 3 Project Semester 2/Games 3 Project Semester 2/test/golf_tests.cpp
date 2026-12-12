@@ -14,3 +14,20 @@ TEST(Ball, StartShotMakesBallMove)
 
     EXPECT_TRUE(ball.isBallMoving());
 }
+
+TEST(Ball, StopBallAtPositionStopsAndPlacesTheBall)
+{
+    Ball ball;
+    // maxBounces, bounceDampening, rollFriction, maxBounceHeight
+    BallPhysics driverPhysics{2, 0.25f, 0.99f, 150.0f};
+
+    ball.startShot(sf::Vector2f(995.0f, 600.0f), 1.0f, driverPhysics);
+
+    ASSERT_TRUE(ball.isBallMoving());
+
+    ball.stopBallAtPosition(sf::Vector2f{990.0f, 500.0f});
+
+    EXPECT_FALSE(ball.isBallMoving());
+    EXPECT_FLOAT_EQ(990.0f, ball.getPosition().x);
+    EXPECT_FLOAT_EQ(500.0f, ball.getPosition().y);
+}

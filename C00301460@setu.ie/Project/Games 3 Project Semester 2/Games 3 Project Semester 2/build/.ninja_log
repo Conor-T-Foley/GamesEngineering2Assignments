@@ -110,7 +110,7 @@
 5096	6841	8187757191994684	_deps/sfml-build/src/SFML/Graphics/CMakeFiles/sfml-graphics.dir/RenderTextureImplFBO.cpp.obj	744b6f523b9fde33
 5665	6959	8187757197675979	_deps/googletest-build/googletest/CMakeFiles/gtest_main.dir/src/gtest_main.cc.obj	145b989296800e4b
 5853	6982	8187757199580228	_deps/sfml-build/src/SFML/Main/CMakeFiles/sfml-main.dir/MainWin32.cpp.obj	cdff271601cbb3cb
-5732	7044	8187757198333423	CMakeFiles/golf_tests.dir/test/golf_tests.cpp.obj	a38b43333af35b88
+24	951	8187778974359838	CMakeFiles/golf_tests.dir/test/golf_tests.cpp.obj	a38b43333af35b88
 5777	7271	8187757198783018	_deps/googletest-build/googlemock/CMakeFiles/gmock_main.dir/src/gmock_main.cc.obj	9ebc56534341d4df
 5579	7920	8187757196836023	_deps/googletest-build/googlemock/CMakeFiles/gmock.dir/src/gmock-all.cc.obj	a33b04f7b807c46a
 3577	9632	8187757176788482	_deps/googletest-build/googletest/CMakeFiles/gtest.dir/src/gtest-all.cc.obj	59745943395a1321
@@ -122,10 +122,6 @@
 309	394	8187757703073977	lib/libgmock_main.a	ae719fb906c32461
 29	738	8187757700278994	CMakeFiles/golf.dir/Ball.cpp.obj	a0dcb96287203991
 738	823	8187757707366246	libgolf.a	7343821b07b1f1ca
-823	1559	8187757715510397	golf_tests.exe	f028c96a52b68b47
-823	1559	8187757715510397	golf_tests[1]_tests.cmake	f028c96a52b68b47
-823	1559	8187757715510397	C:/Users/Conor/Desktop/GamesEngineering2Assignments/C00301460@setu.ie/Project/Games 3 Project Semester 2/Games 3 Project Semester 2/build/golf_tests[1]_tests.cmake	f028c96a52b68b47
-30	942	8187765680755954	CMakeFiles/golf_tests.dir/test/golf_tests.cpp.obj	a38b43333af35b88
-943	1986	8187765700245002	golf_tests.exe	f028c96a52b68b47
-943	1986	8187765700245002	golf_tests[1]_tests.cmake	f028c96a52b68b47
-943	1986	8187765700245002	C:/Users/Conor/Desktop/GamesEngineering2Assignments/C00301460@setu.ie/Project/Games 3 Project Semester 2/Games 3 Project Semester 2/build/golf_tests[1]_tests.cmake	f028c96a52b68b47
+951	1885	8187778992901057	golf_tests.exe	f028c96a52b68b47
+951	1885	8187778992901057	golf_tests[1]_tests.cmake	f028c96a52b68b47
+951	1885	8187778992901057	C:/Users/Conor/Desktop/GamesEngineering2Assignments/C00301460@setu.ie/Project/Games 3 Project Semester 2/Games 3 Project Semester 2/build/golf_tests[1]_tests.cmake	f028c96a52b68b47

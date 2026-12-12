@@ -1,15 +1,20 @@
 {
-  "tests": 1,
+  "tests": 2,
   "name": "AllTests",
   "testsuites": [
     {
       "name": "Ball",
-      "tests": 1,
+      "tests": 2,
       "testsuite": [
         {
-          "name": "Start_shot_makes_ball_move",
+          "name": "StartShotMakesBallMove",
           "file": "C:\/Users\/Conor\/Desktop\/GamesEngineering2Assignments\/C00301460@setu.ie\/Project\/Games 3 Project Semester 2\/Games 3 Project Semester 2\/test\/golf_tests.cpp",
           "line": 5
+        },
+        {
+          "name": "StopBallAtPositionStopsAndPlacesTheBall",
+          "file": "C:\/Users\/Conor\/Desktop\/GamesEngineering2Assignments\/C00301460@setu.ie\/Project\/Games 3 Project Semester 2\/Games 3 Project Semester 2\/test\/golf_tests.cpp",
+          "line": 18
         }
       ]
     }
