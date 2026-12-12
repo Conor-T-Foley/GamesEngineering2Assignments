@@ -1,0 +1,5 @@
+if(EXISTS "C:/Users/Conor/Desktop/GamesEngineering2Assignments/C00301460@setu.ie/Project/Games 3 Project Semester 2/Games 3 Project Semester 2/build/golf_tests[1]_tests.cmake")
+  include("C:/Users/Conor/Desktop/GamesEngineering2Assignments/C00301460@setu.ie/Project/Games 3 Project Semester 2/Games 3 Project Semester 2/build/golf_tests[1]_tests.cmake")
+else()
+  add_test(golf_tests_NOT_BUILT golf_tests_NOT_BUILT)
+endif()

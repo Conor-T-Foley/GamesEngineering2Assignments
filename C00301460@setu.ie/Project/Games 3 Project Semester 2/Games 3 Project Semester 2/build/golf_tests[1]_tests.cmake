@@ -1,0 +1,3 @@
+add_test([=[Sample_Test.Example]=]  [==[C:/Users/Conor/Desktop/GamesEngineering2Assignments/C00301460@setu.ie/Project/Games 3 Project Semester 2/Games 3 Project Semester 2/build/golf_tests.exe]==] [==[--gtest_filter=Sample_Test.Example]==] --gtest_also_run_disabled_tests)
+set_tests_properties([=[Sample_Test.Example]=]  PROPERTIES DEF_SOURCE_LINE [==[C:/Users/Conor/Desktop/GamesEngineering2Assignments/C00301460@setu.ie/Project/Games 3 Project Semester 2/Games 3 Project Semester 2/test/golf_tests.cpp:3]==] WORKING_DIRECTORY [==[C:/Users/Conor/Desktop/GamesEngineering2Assignments/C00301460@setu.ie/Project/Games 3 Project Semester 2/Games 3 Project Semester 2/build]==] SKIP_REGULAR_EXPRESSION [==[\[  SKIPPED \]]==])
+set(  golf_tests_TESTS Sample_Test.Example)

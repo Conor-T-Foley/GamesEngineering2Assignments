@@ -1,5 +1,6 @@
 #include "Ball.h"
 #include <iostream>
+#include <algorithm>
 
 Ball::Ball()
 {
