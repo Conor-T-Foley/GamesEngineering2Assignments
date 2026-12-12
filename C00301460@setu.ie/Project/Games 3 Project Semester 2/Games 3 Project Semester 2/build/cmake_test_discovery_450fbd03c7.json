@@ -1,10 +1,10 @@
 {
-  "tests": 4,
+  "tests": 5,
   "name": "AllTests",
   "testsuites": [
     {
       "name": "Ball",
-      "tests": 4,
+      "tests": 5,
       "testsuite": [
         {
           "name": "StartShotMakesBallMove",
@@ -25,6 +25,11 @@
           "name": "MediumPowerShotLandsWhereExpected",
           "file": "C:\/Users\/Conor\/Desktop\/GamesEngineering2Assignments\/C00301460@setu.ie\/Project\/Games 3 Project Semester 2\/Games 3 Project Semester 2\/test\/golf_tests.cpp",
           "line": 54
+        },
+        {
+          "name": "LowPowerShotLandsWhereExpected",
+          "file": "C:\/Users\/Conor\/Desktop\/GamesEngineering2Assignments\/C00301460@setu.ie\/Project\/Games 3 Project Semester 2\/Games 3 Project Semester 2\/test\/golf_tests.cpp",
+          "line": 78
         }
       ]
     }
