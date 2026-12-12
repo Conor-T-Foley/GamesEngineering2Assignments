@@ -1,0 +1,68 @@
+par: 3
+
+hole:
+  position:
+    - 100
+    - 100
+  radius: 5.0
+
+green:
+  position:
+    - 1050
+    - 170
+  radius: 75.0
+
+teebox:
+  position:
+    - 920
+    - 940
+  size:
+    - 150
+    - 80
+
+fairways:
+  - position:
+      - 990
+      - 440
+    scale:
+      - 1.0
+      - 1.0
+    rotation: 0.0
+
+bunkers:
+  - position:
+      - 1000
+      - 400
+    scale:
+      - 3.0
+      - 1.0
+    rotation: 0.0
+
+water_hazards:
+  - position:
+      - 780
+      - 340
+    scale:
+      - 1.0
+      - 2.0
+    rotation: 0.0
+
+trees:
+  - position:
+      - 1090
+      - 700
+    scale:
+      - 1.5
+      - 1.5
+  - position:
+      - 1050
+      - 680
+    scale:
+      - 1.5
+      - 1.5
+  - position:
+      - 1010
+      - 680
+    scale:
+      - 1.5
+      - 1.5
