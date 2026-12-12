@@ -12,3 +12,12 @@ TEST(Level, BallAtHoleCenterDetectedAsInHole)
     // Argument to isBallInHole is the ball position
     EXPECT_TRUE(level.isBallInHole(sf::Vector2f(100.0f, 100.0f)));
 }
+
+TEST(Level, BallOnLipOfHoleDetectedAsInHole)
+{
+    Level level;
+    level.loadLevelDataFromFile("test/levelElements/hole_test.yaml");
+
+    // Detection radius is 5px so moving the ball 5px off center should still count as in
+    EXPECT_TRUE(level.isBallInHole(sf::Vector2f(105.0f, 100.0f)));
+}
