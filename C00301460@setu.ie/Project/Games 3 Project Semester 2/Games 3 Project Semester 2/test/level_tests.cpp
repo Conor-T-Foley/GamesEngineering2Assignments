@@ -29,3 +29,19 @@ TEST(Level, BallMoreThan5pxFromCenterDoesntCountAsIn)
 
     EXPECT_FALSE(level.isBallInHole(sf::Vector2f(105.01f, 100.0f)));
 }
+
+TEST(Level, Ball5pxDiagonallyFromHoleCenterCountsAsIn)
+{
+    Level level;
+    level.loadLevelDataFromFile("test/levelElements/hole_test.yaml");
+
+    EXPECT_TRUE(level.isBallInHole(sf::Vector2f(103.0f, 104.0f)));
+}
+
+TEST(Level, BallInFirstHazardCountsAsInWater)
+{
+    Level level;
+    level.loadLevelDataFromFile("test/levelElements/water_test.yaml");
+
+    EXPECT_TRUE(level.isBallInWater(sf::Vector2f(300.0f,300.0f)));
+}

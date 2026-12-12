@@ -1,10 +1,10 @@
 {
-  "tests": 9,
+  "tests": 11,
   "name": "AllTests",
   "testsuites": [
     {
       "name": "Level",
-      "tests": 3,
+      "tests": 5,
       "testsuite": [
         {
           "name": "BallAtHoleCenterDetectedAsInHole",
@@ -20,6 +20,16 @@
           "name": "BallMoreThan5pxFromCenterDoesntCountAsIn",
           "file": "C:\/Users\/Conor\/Desktop\/GamesEngineering2Assignments\/C00301460@setu.ie\/Project\/Games 3 Project Semester 2\/Games 3 Project Semester 2\/test\/level_tests.cpp",
           "line": 25
+        },
+        {
+          "name": "Ball5pxDiagonallyFromHoleCenterCountsAsIn",
+          "file": "C:\/Users\/Conor\/Desktop\/GamesEngineering2Assignments\/C00301460@setu.ie\/Project\/Games 3 Project Semester 2\/Games 3 Project Semester 2\/test\/level_tests.cpp",
+          "line": 33
+        },
+        {
+          "name": "BallInFirstHazardCountsAsInWater",
+          "file": "C:\/Users\/Conor\/Desktop\/GamesEngineering2Assignments\/C00301460@setu.ie\/Project\/Games 3 Project Semester 2\/Games 3 Project Semester 2\/test\/level_tests.cpp",
+          "line": 41
         }
       ]
     },
