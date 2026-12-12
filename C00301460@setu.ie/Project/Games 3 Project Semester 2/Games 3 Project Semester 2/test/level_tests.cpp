@@ -45,3 +45,11 @@ TEST(Level, BallInFirstHazardCountsAsInWater)
 
     EXPECT_TRUE(level.isBallInWater(sf::Vector2f(300.0f,300.0f)));
 }
+
+TEST(Level, BallInSecondHazardCountsAsInWater)
+{
+    Level level;
+    level.loadLevelDataFromFile("test/levelElements/water_test.yaml");
+
+    EXPECT_TRUE(level.isBallInWater(sf::Vector2f(600.0f,300.0f)));
+}
