@@ -91,9 +91,8 @@ bool Level::isBallInWater(sf::Vector2f t_ballPosition)
 		{
 			return true;
 		}
-
-		return false;
 	}
+	return false;
 }
 
 bool Level::isBallInBunker(sf::Vector2f t_ballPosition)
