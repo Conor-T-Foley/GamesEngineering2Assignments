@@ -1,4 +1,5 @@
 #include "Level.h"
+#include <cmath>
 
 Level::Level() :
 	treeTexture("ASSETS\\IMAGES\\tree.png"),

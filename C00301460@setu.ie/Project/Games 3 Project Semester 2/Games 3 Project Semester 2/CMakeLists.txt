@@ -22,7 +22,7 @@ FetchContent_MakeAvailable(googletest SFML)
 
 enable_testing()
 
-add_library(golf STATIC Ball.cpp Ball.h)
+add_library(golf STATIC Ball.cpp Ball.h Level.cpp Level.h Yaml.cpp Yaml.hpp)
 target_include_directories(golf PUBLIC .)
 target_link_libraries(golf PUBLIC SFML::Graphics)
 
@@ -30,4 +30,4 @@ add_executable(golf_tests test/golf_tests.cpp)
 target_link_libraries(golf_tests PRIVATE golf GTest::gtest_main)
 
 include(GoogleTest)
-gtest_discover_tests(golf_tests)
+gtest_discover_tests(golf_tests WORKING_DIRECTORY ${CMAKE_SOURCE_DIR})

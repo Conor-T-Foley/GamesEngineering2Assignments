@@ -1,11 +1,11 @@
 Sample_Test.Example 1 0.0084043
 Ball.Start_shot_makes_ball_move 1 0.061483
-Ball.StartShotMakesBallMove 10 0.00614203
+Ball.StartShotMakesBallMove 11 0.00647938
 Ball.stopBallAtPositionStopsAndPlacesTheBall 2 0.0374895
-Ball.StopBallAtPositionStopsAndPlacesTheBall 8 0.00760279
-Ball.FullPowerShotLandsWhereExpected 6 0.0103077
-Ball.MediumPowerShotLandsWhereExpected 5 0.0122174
-Ball.LowPowerShotLandsWhereExpected 4 0.0154746
+Ball.StopBallAtPositionStopsAndPlacesTheBall 9 0.00818763
+Ball.FullPowerShotLandsWhereExpected 7 0.0109342
+Ball.MediumPowerShotLandsWhereExpected 6 0.0128821
+Ball.LowPowerShotLandsWhereExpected 5 0.0153169
 Ball.DoesAZeroPowerShotStayInStartingPosition 0 0
-Ball.ZeroPowerShotStaysInStartingPosition 1 0.0609649
+Ball.ZeroPowerShotStaysInStartingPosition 2 0.0313564
 ---
