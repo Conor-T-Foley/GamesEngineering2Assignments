@@ -97,3 +97,14 @@ TEST(Level, BallJustOutsideHeightIsNotInBunker)
 
     EXPECT_FALSE(level.isBallInBunker(sf::Vector2f(1000.0f, 451.0f)));
 }
+
+TEST(Level, BallInsideBoundingBoxCornerIsNotInBunker)
+{
+    // Ball within the bounding box should not trigger as being in the bunker as it uses an ellipse test for collision
+
+    Level level;
+    // Bunker is at (1000, 400), its radius is 50 and its scale is (3, 1) so 150px wide and 50px tall
+    level.loadLevelDataFromFile("test/levelElements/hole_test.yaml");
+
+    EXPECT_FALSE(level.isBallInBunker(sf::Vector2f(1100.0f, 445.0f)));
+}
