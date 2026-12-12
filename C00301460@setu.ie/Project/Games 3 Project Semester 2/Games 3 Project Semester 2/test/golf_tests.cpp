@@ -99,7 +99,7 @@ TEST(Ball, LowPowerShotLandsWhereExpected)
 
 }
 
-TEST(Ball, DoesAZeroPowerShotStayInStartingPosition)
+TEST(Ball, ZeroPowerShotStaysInStartingPosition)
 {
     Ball ball;
 

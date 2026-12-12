@@ -61,7 +61,14 @@ void Ball::updateBall(sf::Time t_deltaTime)
 
             sf::Vector2f shotDirection = targetAfterPower - ballStartPosition;
             float shotLength = length(shotDirection);
-            ballVelocity = (shotDirection / shotLength) * ballSpeed * 0.4f;
+            if (shotLength == 0.0f)
+            {
+                ballVelocity = {0.0f,0.0f};
+            }
+            else
+            {
+                ballVelocity = (shotDirection / shotLength) * ballSpeed * 0.4f;
+            }
         }
         else
         {
