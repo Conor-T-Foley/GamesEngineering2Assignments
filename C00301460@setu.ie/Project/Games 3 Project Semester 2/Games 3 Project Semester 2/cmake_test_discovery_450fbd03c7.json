@@ -1,5 +1,5 @@
 {
-  "tests": 18,
+  "tests": 19,
   "name": "AllTests",
   "testsuites": [
     {
@@ -25,7 +25,7 @@
     },
     {
       "name": "Level",
-      "tests": 8,
+      "tests": 9,
       "testsuite": [
         {
           "name": "BallAtHoleCenterDetectedAsInHole",
@@ -66,6 +66,11 @@
           "name": "BallAtBunkerCenterIsInBunker",
           "file": "C:\/Users\/Conor\/Desktop\/GamesEngineering2Assignments\/C00301460@setu.ie\/Project\/Games 3 Project Semester 2\/Games 3 Project Semester 2\/test\/level_tests.cpp",
           "line": 65
+        },
+        {
+          "name": "BallAtBunkersWidthEdgeIsInBunker",
+          "file": "C:\/Users\/Conor\/Desktop\/GamesEngineering2Assignments\/C00301460@setu.ie\/Project\/Games 3 Project Semester 2\/Games 3 Project Semester 2\/test\/level_tests.cpp",
+          "line": 74
         }
       ]
     },
