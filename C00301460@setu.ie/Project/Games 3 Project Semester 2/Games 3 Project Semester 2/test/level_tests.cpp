@@ -88,3 +88,12 @@ TEST(Level, BallAtBunkersHeightEdgeIsInBunker)
 
     EXPECT_TRUE(level.isBallInBunker(sf::Vector2f(1000.0f, 450.0f)));
 }
+
+TEST(Level, BallJustOutsideHeightIsNotInBunker)
+{
+    Level level;
+    // Bunker is at (1000, 400), its radius is 50 and its scale is (3, 1) so 150px wide and 50px tall
+    level.loadLevelDataFromFile("test/levelElements/hole_test.yaml");
+
+    EXPECT_FALSE(level.isBallInBunker(sf::Vector2f(1000.0f, 451.0f)));
+}
