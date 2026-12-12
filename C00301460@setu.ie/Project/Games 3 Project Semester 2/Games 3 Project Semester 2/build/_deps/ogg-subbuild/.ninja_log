@@ -1,0 +1,21 @@
+# ninja log v7
+2	56	8187886531611411	ogg-populate-prefix/src/ogg-populate-stamp/ogg-populate-mkdir	5c26d604d5339c54
+2	56	8187886531611411	C:/Users/Conor/Desktop/GamesEngineering2Assignments/C00301460@setu.ie/Project/Games 3 Project Semester 2/Games 3 Project Semester 2/build/_deps/ogg-subbuild/ogg-populate-prefix/src/ogg-populate-stamp/ogg-populate-mkdir	5c26d604d5339c54
+57	2597	8187886557018719	ogg-populate-prefix/src/ogg-populate-stamp/ogg-populate-download	30f5717c7f6f23f6
+57	2597	8187886557018719	C:/Users/Conor/Desktop/GamesEngineering2Assignments/C00301460@setu.ie/Project/Games 3 Project Semester 2/Games 3 Project Semester 2/build/_deps/ogg-subbuild/ogg-populate-prefix/src/ogg-populate-stamp/ogg-populate-download	30f5717c7f6f23f6
+2597	2833	8187886557068706	ogg-populate-prefix/src/ogg-populate-stamp/ogg-populate-update	e42c4aa86bcea686
+2597	2833	8187886557068706	C:/Users/Conor/Desktop/GamesEngineering2Assignments/C00301460@setu.ie/Project/Games 3 Project Semester 2/Games 3 Project Semester 2/build/_deps/ogg-subbuild/ogg-populate-prefix/src/ogg-populate-stamp/ogg-populate-update	e42c4aa86bcea686
+2833	2891	8187886559961045	ogg-populate-prefix/src/ogg-populate-stamp/ogg-populate-patch	9945e1fb5c57b1bb
+2833	2891	8187886559961045	C:/Users/Conor/Desktop/GamesEngineering2Assignments/C00301460@setu.ie/Project/Games 3 Project Semester 2/Games 3 Project Semester 2/build/_deps/ogg-subbuild/ogg-populate-prefix/src/ogg-populate-stamp/ogg-populate-patch	9945e1fb5c57b1bb
+2891	2944	8187886560496208	ogg-populate-prefix/src/ogg-populate-stamp/ogg-populate-configure	2d369c88ddeecbd3
+2891	2944	8187886560496208	C:/Users/Conor/Desktop/GamesEngineering2Assignments/C00301460@setu.ie/Project/Games 3 Project Semester 2/Games 3 Project Semester 2/build/_deps/ogg-subbuild/ogg-populate-prefix/src/ogg-populate-stamp/ogg-populate-configure	2d369c88ddeecbd3
+2944	2996	8187886561016391	ogg-populate-prefix/src/ogg-populate-stamp/ogg-populate-build	8df7deaf4b216777
+2944	2996	8187886561016391	C:/Users/Conor/Desktop/GamesEngineering2Assignments/C00301460@setu.ie/Project/Games 3 Project Semester 2/Games 3 Project Semester 2/build/_deps/ogg-subbuild/ogg-populate-prefix/src/ogg-populate-stamp/ogg-populate-build	8df7deaf4b216777
+2996	3048	8187886561536417	ogg-populate-prefix/src/ogg-populate-stamp/ogg-populate-install	a570d7971191fcc7
+2996	3048	8187886561536417	C:/Users/Conor/Desktop/GamesEngineering2Assignments/C00301460@setu.ie/Project/Games 3 Project Semester 2/Games 3 Project Semester 2/build/_deps/ogg-subbuild/ogg-populate-prefix/src/ogg-populate-stamp/ogg-populate-install	a570d7971191fcc7
+3049	3101	8187886562063965	ogg-populate-prefix/src/ogg-populate-stamp/ogg-populate-test	6af9ca85400b291e
+3049	3101	8187886562063965	C:/Users/Conor/Desktop/GamesEngineering2Assignments/C00301460@setu.ie/Project/Games 3 Project Semester 2/Games 3 Project Semester 2/build/_deps/ogg-subbuild/ogg-populate-prefix/src/ogg-populate-stamp/ogg-populate-test	6af9ca85400b291e
+3101	3170	8187886562759291	CMakeFiles/ogg-populate-complete	36a0051dedf7ab
+3101	3170	8187886562759291	ogg-populate-prefix/src/ogg-populate-stamp/ogg-populate-done	36a0051dedf7ab
+3101	3170	8187886562759291	C:/Users/Conor/Desktop/GamesEngineering2Assignments/C00301460@setu.ie/Project/Games 3 Project Semester 2/Games 3 Project Semester 2/build/_deps/ogg-subbuild/CMakeFiles/ogg-populate-complete	36a0051dedf7ab
+3101	3170	8187886562759291	C:/Users/Conor/Desktop/GamesEngineering2Assignments/C00301460@setu.ie/Project/Games 3 Project Semester 2/Games 3 Project Semester 2/build/_deps/ogg-subbuild/ogg-populate-prefix/src/ogg-populate-stamp/ogg-populate-done	36a0051dedf7ab

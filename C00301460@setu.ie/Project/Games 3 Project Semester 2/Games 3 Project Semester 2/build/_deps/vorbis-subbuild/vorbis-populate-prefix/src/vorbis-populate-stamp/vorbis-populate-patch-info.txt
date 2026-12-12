@@ -1,0 +1,6 @@
+# This is a generated file and its contents are an internal implementation detail.
+# The update step will be re-executed if anything in this file changes.
+# No other meaning or use of this file is supported.
+
+command=C:/msys64/ucrt64/bin/cmake.exe;-DVORBIS_DIR=C:/Users/Conor/Desktop/GamesEngineering2Assignments/C00301460@setu.ie/Project/Games 3 Project Semester 2/Games 3 Project Semester 2/build/_deps/vorbis-src;-P;C:/Users/Conor/Desktop/GamesEngineering2Assignments/C00301460@setu.ie/Project/Games 3 Project Semester 2/Games 3 Project Semester 2/build/_deps/sfml-src/tools/vorbis/PatchVorbis.cmake
+work_dir=C:/Users/Conor/Desktop/GamesEngineering2Assignments/C00301460@setu.ie/Project/Games 3 Project Semester 2/Games 3 Project Semester 2/build/_deps/vorbis-src

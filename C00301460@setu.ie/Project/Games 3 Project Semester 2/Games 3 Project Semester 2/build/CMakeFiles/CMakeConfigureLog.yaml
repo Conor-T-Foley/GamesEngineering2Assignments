@@ -2959,3 +2959,1248 @@ events:
         - "C:/msys64/ucrt64"
         - "C:/Program Files (x86)/golf_game_tests"
 ...
+
+---
+events:
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "C:/msys64/ucrt64/share/cmake/Modules/CheckIncludeFiles.cmake:201 (try_compile)"
+      - "build/_deps/ogg-src/CMakeLists.txt:57 (check_include_files)"
+    checks:
+      - "Looking for include file inttypes.h"
+    directories:
+      source: "C:/Users/Conor/Desktop/GamesEngineering2Assignments/C00301460@setu.ie/Project/Games 3 Project Semester 2/Games 3 Project Semester 2/build/CMakeFiles/CMakeScratch/TryCompile-747w0j"
+      binary: "C:/Users/Conor/Desktop/GamesEngineering2Assignments/C00301460@setu.ie/Project/Games 3 Project Semester 2/Games 3 Project Semester 2/build/CMakeFiles/CMakeScratch/TryCompile-747w0j"
+    cmakeVariables:
+      CMAKE_CXX_STDLIB_MODULES_JSON: ""
+      CMAKE_C_FLAGS: ""
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "C:/Users/Conor/Desktop/GamesEngineering2Assignments/C00301460@setu.ie/Project/Games 3 Project Semester 2/Games 3 Project Semester 2/build/_deps/sfml-src/cmake/Modules/"
+      CMAKE_OSX_DEPLOYMENT_TARGET: "13.0"
+    buildResult:
+      variable: "INCLUDE_INTTYPES_H"
+      cached: true
+      stdout: |
+        Change Dir: 'C:/Users/Conor/Desktop/GamesEngineering2Assignments/C00301460@setu.ie/Project/Games 3 Project Semester 2/Games 3 Project Semester 2/build/CMakeFiles/CMakeScratch/TryCompile-747w0j'
+        
+        Run Build Command(s): C:/msys64/ucrt64/bin/ninja.exe -v cmTC_ce999
+        [1/2] C:\\msys64\\ucrt64\\bin\\cc.exe    -o CMakeFiles/cmTC_ce999.dir/INCLUDE_INTTYPES_H.c.obj -c "C:/Users/Conor/Desktop/GamesEngineering2Assignments/C00301460@setu.ie/Project/Games 3 Project Semester 2/Games 3 Project Semester 2/build/CMakeFiles/CMakeScratch/TryCompile-747w0j/INCLUDE_INTTYPES_H.c"
+        [2/2] C:\\WINDOWS\\system32\\cmd.exe /C "cd . && C:\\msys64\\ucrt64\\bin\\cc.exe   CMakeFiles/cmTC_ce999.dir/INCLUDE_INTTYPES_H.c.obj -o cmTC_ce999.exe -Wl,--out-implib,libcmTC_ce999.dll.a -Wl,--major-image-version,0,--minor-image-version,0  -lkernel32 -luser32 -lgdi32 -lwinspool -lshell32 -lole32 -loleaut32 -luuid -lcomdlg32 -ladvapi32 && cd ."
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "C:/msys64/ucrt64/share/cmake/Modules/CheckIncludeFiles.cmake:201 (try_compile)"
+      - "build/_deps/ogg-src/CMakeLists.txt:58 (check_include_files)"
+    checks:
+      - "Looking for include file stdint.h"
+    directories:
+      source: "C:/Users/Conor/Desktop/GamesEngineering2Assignments/C00301460@setu.ie/Project/Games 3 Project Semester 2/Games 3 Project Semester 2/build/CMakeFiles/CMakeScratch/TryCompile-obqmum"
+      binary: "C:/Users/Conor/Desktop/GamesEngineering2Assignments/C00301460@setu.ie/Project/Games 3 Project Semester 2/Games 3 Project Semester 2/build/CMakeFiles/CMakeScratch/TryCompile-obqmum"
+    cmakeVariables:
+      CMAKE_CXX_STDLIB_MODULES_JSON: ""
+      CMAKE_C_FLAGS: ""
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "C:/Users/Conor/Desktop/GamesEngineering2Assignments/C00301460@setu.ie/Project/Games 3 Project Semester 2/Games 3 Project Semester 2/build/_deps/sfml-src/cmake/Modules/"
+      CMAKE_OSX_DEPLOYMENT_TARGET: "13.0"
+    buildResult:
+      variable: "INCLUDE_STDINT_H"
+      cached: true
+      stdout: |
+        Change Dir: 'C:/Users/Conor/Desktop/GamesEngineering2Assignments/C00301460@setu.ie/Project/Games 3 Project Semester 2/Games 3 Project Semester 2/build/CMakeFiles/CMakeScratch/TryCompile-obqmum'
+        
+        Run Build Command(s): C:/msys64/ucrt64/bin/ninja.exe -v cmTC_27752
+        [1/2] C:\\msys64\\ucrt64\\bin\\cc.exe    -o CMakeFiles/cmTC_27752.dir/INCLUDE_STDINT_H.c.obj -c "C:/Users/Conor/Desktop/GamesEngineering2Assignments/C00301460@setu.ie/Project/Games 3 Project Semester 2/Games 3 Project Semester 2/build/CMakeFiles/CMakeScratch/TryCompile-obqmum/INCLUDE_STDINT_H.c"
+        [2/2] C:\\WINDOWS\\system32\\cmd.exe /C "cd . && C:\\msys64\\ucrt64\\bin\\cc.exe   CMakeFiles/cmTC_27752.dir/INCLUDE_STDINT_H.c.obj -o cmTC_27752.exe -Wl,--out-implib,libcmTC_27752.dll.a -Wl,--major-image-version,0,--minor-image-version,0  -lkernel32 -luser32 -lgdi32 -lwinspool -lshell32 -lole32 -loleaut32 -luuid -lcomdlg32 -ladvapi32 && cd ."
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "C:/msys64/ucrt64/share/cmake/Modules/CheckIncludeFiles.cmake:201 (try_compile)"
+      - "build/_deps/ogg-src/CMakeLists.txt:59 (check_include_files)"
+    checks:
+      - "Looking for include file sys/types.h"
+    directories:
+      source: "C:/Users/Conor/Desktop/GamesEngineering2Assignments/C00301460@setu.ie/Project/Games 3 Project Semester 2/Games 3 Project Semester 2/build/CMakeFiles/CMakeScratch/TryCompile-7mhwdv"
+      binary: "C:/Users/Conor/Desktop/GamesEngineering2Assignments/C00301460@setu.ie/Project/Games 3 Project Semester 2/Games 3 Project Semester 2/build/CMakeFiles/CMakeScratch/TryCompile-7mhwdv"
+    cmakeVariables:
+      CMAKE_CXX_STDLIB_MODULES_JSON: ""
+      CMAKE_C_FLAGS: ""
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "C:/Users/Conor/Desktop/GamesEngineering2Assignments/C00301460@setu.ie/Project/Games 3 Project Semester 2/Games 3 Project Semester 2/build/_deps/sfml-src/cmake/Modules/"
+      CMAKE_OSX_DEPLOYMENT_TARGET: "13.0"
+    buildResult:
+      variable: "INCLUDE_SYS_TYPES_H"
+      cached: true
+      stdout: |
+        Change Dir: 'C:/Users/Conor/Desktop/GamesEngineering2Assignments/C00301460@setu.ie/Project/Games 3 Project Semester 2/Games 3 Project Semester 2/build/CMakeFiles/CMakeScratch/TryCompile-7mhwdv'
+        
+        Run Build Command(s): C:/msys64/ucrt64/bin/ninja.exe -v cmTC_f6d78
+        [1/2] C:\\msys64\\ucrt64\\bin\\cc.exe    -o CMakeFiles/cmTC_f6d78.dir/INCLUDE_SYS_TYPES_H.c.obj -c "C:/Users/Conor/Desktop/GamesEngineering2Assignments/C00301460@setu.ie/Project/Games 3 Project Semester 2/Games 3 Project Semester 2/build/CMakeFiles/CMakeScratch/TryCompile-7mhwdv/INCLUDE_SYS_TYPES_H.c"
+        [2/2] C:\\WINDOWS\\system32\\cmd.exe /C "cd . && C:\\msys64\\ucrt64\\bin\\cc.exe   CMakeFiles/cmTC_f6d78.dir/INCLUDE_SYS_TYPES_H.c.obj -o cmTC_f6d78.exe -Wl,--out-implib,libcmTC_f6d78.dll.a -Wl,--major-image-version,0,--minor-image-version,0  -lkernel32 -luser32 -lgdi32 -lwinspool -lshell32 -lole32 -loleaut32 -luuid -lcomdlg32 -ladvapi32 && cd ."
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "C:/msys64/ucrt64/share/cmake/Modules/CheckIncludeFile.cmake:174 (try_compile)"
+      - "C:/msys64/ucrt64/share/cmake/Modules/CheckTypeSize.cmake:462 (check_include_file)"
+      - "build/_deps/ogg-src/cmake/CheckSizes.cmake:3 (check_type_size)"
+      - "build/_deps/ogg-src/CMakeLists.txt:69 (include)"
+    checks:
+      - "Looking for sys/types.h"
+    directories:
+      source: "C:/Users/Conor/Desktop/GamesEngineering2Assignments/C00301460@setu.ie/Project/Games 3 Project Semester 2/Games 3 Project Semester 2/build/CMakeFiles/CMakeScratch/TryCompile-qequw8"
+      binary: "C:/Users/Conor/Desktop/GamesEngineering2Assignments/C00301460@setu.ie/Project/Games 3 Project Semester 2/Games 3 Project Semester 2/build/CMakeFiles/CMakeScratch/TryCompile-qequw8"
+    cmakeVariables:
+      CMAKE_CXX_STDLIB_MODULES_JSON: ""
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "C:/Users/Conor/Desktop/GamesEngineering2Assignments/C00301460@setu.ie/Project/Games 3 Project Semester 2/Games 3 Project Semester 2/build/_deps/sfml-src/cmake/Modules/;C:/Users/Conor/Desktop/GamesEngineering2Assignments/C00301460@setu.ie/Project/Games 3 Project Semester 2/Games 3 Project Semester 2/build/_deps/ogg-src/cmake"
+      CMAKE_OSX_DEPLOYMENT_TARGET: "13.0"
+    buildResult:
+      variable: "HAVE_SYS_TYPES_H"
+      cached: true
+      stdout: |
+        Change Dir: 'C:/Users/Conor/Desktop/GamesEngineering2Assignments/C00301460@setu.ie/Project/Games 3 Project Semester 2/Games 3 Project Semester 2/build/CMakeFiles/CMakeScratch/TryCompile-qequw8'
+        
+        Run Build Command(s): C:/msys64/ucrt64/bin/ninja.exe -v cmTC_cab35
+        [1/2] C:\\msys64\\ucrt64\\bin\\cc.exe    -o CMakeFiles/cmTC_cab35.dir/CheckIncludeFile.c.obj -c "C:/Users/Conor/Desktop/GamesEngineering2Assignments/C00301460@setu.ie/Project/Games 3 Project Semester 2/Games 3 Project Semester 2/build/CMakeFiles/CMakeScratch/TryCompile-qequw8/CheckIncludeFile.c"
+        [2/2] C:\\WINDOWS\\system32\\cmd.exe /C "cd . && C:\\msys64\\ucrt64\\bin\\cc.exe   CMakeFiles/cmTC_cab35.dir/CheckIncludeFile.c.obj -o cmTC_cab35.exe -Wl,--out-implib,libcmTC_cab35.dll.a -Wl,--major-image-version,0,--minor-image-version,0  -lkernel32 -luser32 -lgdi32 -lwinspool -lshell32 -lole32 -loleaut32 -luuid -lcomdlg32 -ladvapi32 && cd ."
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "C:/msys64/ucrt64/share/cmake/Modules/CheckIncludeFile.cmake:174 (try_compile)"
+      - "C:/msys64/ucrt64/share/cmake/Modules/CheckTypeSize.cmake:463 (check_include_file)"
+      - "build/_deps/ogg-src/cmake/CheckSizes.cmake:3 (check_type_size)"
+      - "build/_deps/ogg-src/CMakeLists.txt:69 (include)"
+    checks:
+      - "Looking for stdint.h"
+    directories:
+      source: "C:/Users/Conor/Desktop/GamesEngineering2Assignments/C00301460@setu.ie/Project/Games 3 Project Semester 2/Games 3 Project Semester 2/build/CMakeFiles/CMakeScratch/TryCompile-do1bm9"
+      binary: "C:/Users/Conor/Desktop/GamesEngineering2Assignments/C00301460@setu.ie/Project/Games 3 Project Semester 2/Games 3 Project Semester 2/build/CMakeFiles/CMakeScratch/TryCompile-do1bm9"
+    cmakeVariables:
+      CMAKE_CXX_STDLIB_MODULES_JSON: ""
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "C:/Users/Conor/Desktop/GamesEngineering2Assignments/C00301460@setu.ie/Project/Games 3 Project Semester 2/Games 3 Project Semester 2/build/_deps/sfml-src/cmake/Modules/;C:/Users/Conor/Desktop/GamesEngineering2Assignments/C00301460@setu.ie/Project/Games 3 Project Semester 2/Games 3 Project Semester 2/build/_deps/ogg-src/cmake"
+      CMAKE_OSX_DEPLOYMENT_TARGET: "13.0"
+    buildResult:
+      variable: "HAVE_STDINT_H"
+      cached: true
+      stdout: |
+        Change Dir: 'C:/Users/Conor/Desktop/GamesEngineering2Assignments/C00301460@setu.ie/Project/Games 3 Project Semester 2/Games 3 Project Semester 2/build/CMakeFiles/CMakeScratch/TryCompile-do1bm9'
+        
+        Run Build Command(s): C:/msys64/ucrt64/bin/ninja.exe -v cmTC_7aecc
+        [1/2] C:\\msys64\\ucrt64\\bin\\cc.exe    -o CMakeFiles/cmTC_7aecc.dir/CheckIncludeFile.c.obj -c "C:/Users/Conor/Desktop/GamesEngineering2Assignments/C00301460@setu.ie/Project/Games 3 Project Semester 2/Games 3 Project Semester 2/build/CMakeFiles/CMakeScratch/TryCompile-do1bm9/CheckIncludeFile.c"
+        [2/2] C:\\WINDOWS\\system32\\cmd.exe /C "cd . && C:\\msys64\\ucrt64\\bin\\cc.exe   CMakeFiles/cmTC_7aecc.dir/CheckIncludeFile.c.obj -o cmTC_7aecc.exe -Wl,--out-implib,libcmTC_7aecc.dll.a -Wl,--major-image-version,0,--minor-image-version,0  -lkernel32 -luser32 -lgdi32 -lwinspool -lshell32 -lole32 -loleaut32 -luuid -lcomdlg32 -ladvapi32 && cd ."
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "C:/msys64/ucrt64/share/cmake/Modules/CheckIncludeFile.cmake:174 (try_compile)"
+      - "C:/msys64/ucrt64/share/cmake/Modules/CheckTypeSize.cmake:464 (check_include_file)"
+      - "build/_deps/ogg-src/cmake/CheckSizes.cmake:3 (check_type_size)"
+      - "build/_deps/ogg-src/CMakeLists.txt:69 (include)"
+    checks:
+      - "Looking for stddef.h"
+    directories:
+      source: "C:/Users/Conor/Desktop/GamesEngineering2Assignments/C00301460@setu.ie/Project/Games 3 Project Semester 2/Games 3 Project Semester 2/build/CMakeFiles/CMakeScratch/TryCompile-l0pqlh"
+      binary: "C:/Users/Conor/Desktop/GamesEngineering2Assignments/C00301460@setu.ie/Project/Games 3 Project Semester 2/Games 3 Project Semester 2/build/CMakeFiles/CMakeScratch/TryCompile-l0pqlh"
+    cmakeVariables:
+      CMAKE_CXX_STDLIB_MODULES_JSON: ""
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "C:/Users/Conor/Desktop/GamesEngineering2Assignments/C00301460@setu.ie/Project/Games 3 Project Semester 2/Games 3 Project Semester 2/build/_deps/sfml-src/cmake/Modules/;C:/Users/Conor/Desktop/GamesEngineering2Assignments/C00301460@setu.ie/Project/Games 3 Project Semester 2/Games 3 Project Semester 2/build/_deps/ogg-src/cmake"
+      CMAKE_OSX_DEPLOYMENT_TARGET: "13.0"
+    buildResult:
+      variable: "HAVE_STDDEF_H"
+      cached: true
+      stdout: |
+        Change Dir: 'C:/Users/Conor/Desktop/GamesEngineering2Assignments/C00301460@setu.ie/Project/Games 3 Project Semester 2/Games 3 Project Semester 2/build/CMakeFiles/CMakeScratch/TryCompile-l0pqlh'
+        
+        Run Build Command(s): C:/msys64/ucrt64/bin/ninja.exe -v cmTC_3d78d
+        [1/2] C:\\msys64\\ucrt64\\bin\\cc.exe    -o CMakeFiles/cmTC_3d78d.dir/CheckIncludeFile.c.obj -c "C:/Users/Conor/Desktop/GamesEngineering2Assignments/C00301460@setu.ie/Project/Games 3 Project Semester 2/Games 3 Project Semester 2/build/CMakeFiles/CMakeScratch/TryCompile-l0pqlh/CheckIncludeFile.c"
+        [2/2] C:\\WINDOWS\\system32\\cmd.exe /C "cd . && C:\\msys64\\ucrt64\\bin\\cc.exe   CMakeFiles/cmTC_3d78d.dir/CheckIncludeFile.c.obj -o cmTC_3d78d.exe -Wl,--out-implib,libcmTC_3d78d.dll.a -Wl,--major-image-version,0,--minor-image-version,0  -lkernel32 -luser32 -lgdi32 -lwinspool -lshell32 -lole32 -loleaut32 -luuid -lcomdlg32 -ladvapi32 && cd ."
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "C:/msys64/ucrt64/share/cmake/Modules/CheckTypeSize.cmake:348 (try_compile)"
+      - "C:/msys64/ucrt64/share/cmake/Modules/CheckTypeSize.cmake:481 (__check_type_size_impl)"
+      - "build/_deps/ogg-src/cmake/CheckSizes.cmake:3 (check_type_size)"
+      - "build/_deps/ogg-src/CMakeLists.txt:69 (include)"
+    checks:
+      - "Check size of int16_t"
+    directories:
+      source: "C:/Users/Conor/Desktop/GamesEngineering2Assignments/C00301460@setu.ie/Project/Games 3 Project Semester 2/Games 3 Project Semester 2/build/CMakeFiles/CMakeScratch/TryCompile-bm1bbl"
+      binary: "C:/Users/Conor/Desktop/GamesEngineering2Assignments/C00301460@setu.ie/Project/Games 3 Project Semester 2/Games 3 Project Semester 2/build/CMakeFiles/CMakeScratch/TryCompile-bm1bbl"
+    cmakeVariables:
+      CMAKE_CXX_STDLIB_MODULES_JSON: ""
+      CMAKE_C_FLAGS: ""
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "C:/Users/Conor/Desktop/GamesEngineering2Assignments/C00301460@setu.ie/Project/Games 3 Project Semester 2/Games 3 Project Semester 2/build/_deps/sfml-src/cmake/Modules/;C:/Users/Conor/Desktop/GamesEngineering2Assignments/C00301460@setu.ie/Project/Games 3 Project Semester 2/Games 3 Project Semester 2/build/_deps/ogg-src/cmake"
+      CMAKE_OSX_DEPLOYMENT_TARGET: "13.0"
+    buildResult:
+      variable: "HAVE_INT16_SIZE"
+      cached: true
+      stdout: |
+        Change Dir: 'C:/Users/Conor/Desktop/GamesEngineering2Assignments/C00301460@setu.ie/Project/Games 3 Project Semester 2/Games 3 Project Semester 2/build/CMakeFiles/CMakeScratch/TryCompile-bm1bbl'
+        
+        Run Build Command(s): C:/msys64/ucrt64/bin/ninja.exe -v cmTC_7ec62
+        [1/2] C:\\msys64\\ucrt64\\bin\\cc.exe    -o CMakeFiles/cmTC_7ec62.dir/INT16_SIZE.c.obj -c "C:/Users/Conor/Desktop/GamesEngineering2Assignments/C00301460@setu.ie/Project/Games 3 Project Semester 2/Games 3 Project Semester 2/build/CMakeFiles/CMakeScratch/TryCompile-bm1bbl/INT16_SIZE.c"
+        [2/2] C:\\WINDOWS\\system32\\cmd.exe /C "cd . && C:\\msys64\\ucrt64\\bin\\cc.exe   CMakeFiles/cmTC_7ec62.dir/INT16_SIZE.c.obj -o cmTC_7ec62.exe -Wl,--out-implib,libcmTC_7ec62.dll.a -Wl,--major-image-version,0,--minor-image-version,0  -lkernel32 -luser32 -lgdi32 -lwinspool -lshell32 -lole32 -loleaut32 -luuid -lcomdlg32 -ladvapi32 && cd ."
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "C:/msys64/ucrt64/share/cmake/Modules/CheckTypeSize.cmake:348 (try_compile)"
+      - "C:/msys64/ucrt64/share/cmake/Modules/CheckTypeSize.cmake:481 (__check_type_size_impl)"
+      - "build/_deps/ogg-src/cmake/CheckSizes.cmake:4 (check_type_size)"
+      - "build/_deps/ogg-src/CMakeLists.txt:69 (include)"
+    checks:
+      - "Check size of uint16_t"
+    directories:
+      source: "C:/Users/Conor/Desktop/GamesEngineering2Assignments/C00301460@setu.ie/Project/Games 3 Project Semester 2/Games 3 Project Semester 2/build/CMakeFiles/CMakeScratch/TryCompile-eelsxq"
+      binary: "C:/Users/Conor/Desktop/GamesEngineering2Assignments/C00301460@setu.ie/Project/Games 3 Project Semester 2/Games 3 Project Semester 2/build/CMakeFiles/CMakeScratch/TryCompile-eelsxq"
+    cmakeVariables:
+      CMAKE_CXX_STDLIB_MODULES_JSON: ""
+      CMAKE_C_FLAGS: ""
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "C:/Users/Conor/Desktop/GamesEngineering2Assignments/C00301460@setu.ie/Project/Games 3 Project Semester 2/Games 3 Project Semester 2/build/_deps/sfml-src/cmake/Modules/;C:/Users/Conor/Desktop/GamesEngineering2Assignments/C00301460@setu.ie/Project/Games 3 Project Semester 2/Games 3 Project Semester 2/build/_deps/ogg-src/cmake"
+      CMAKE_OSX_DEPLOYMENT_TARGET: "13.0"
+    buildResult:
+      variable: "HAVE_UINT16_SIZE"
+      cached: true
+      stdout: |
+        Change Dir: 'C:/Users/Conor/Desktop/GamesEngineering2Assignments/C00301460@setu.ie/Project/Games 3 Project Semester 2/Games 3 Project Semester 2/build/CMakeFiles/CMakeScratch/TryCompile-eelsxq'
+        
+        Run Build Command(s): C:/msys64/ucrt64/bin/ninja.exe -v cmTC_26175
+        [1/2] C:\\msys64\\ucrt64\\bin\\cc.exe    -o CMakeFiles/cmTC_26175.dir/UINT16_SIZE.c.obj -c "C:/Users/Conor/Desktop/GamesEngineering2Assignments/C00301460@setu.ie/Project/Games 3 Project Semester 2/Games 3 Project Semester 2/build/CMakeFiles/CMakeScratch/TryCompile-eelsxq/UINT16_SIZE.c"
+        [2/2] C:\\WINDOWS\\system32\\cmd.exe /C "cd . && C:\\msys64\\ucrt64\\bin\\cc.exe   CMakeFiles/cmTC_26175.dir/UINT16_SIZE.c.obj -o cmTC_26175.exe -Wl,--out-implib,libcmTC_26175.dll.a -Wl,--major-image-version,0,--minor-image-version,0  -lkernel32 -luser32 -lgdi32 -lwinspool -lshell32 -lole32 -loleaut32 -luuid -lcomdlg32 -ladvapi32 && cd ."
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "C:/msys64/ucrt64/share/cmake/Modules/CheckTypeSize.cmake:348 (try_compile)"
+      - "C:/msys64/ucrt64/share/cmake/Modules/CheckTypeSize.cmake:481 (__check_type_size_impl)"
+      - "build/_deps/ogg-src/cmake/CheckSizes.cmake:5 (check_type_size)"
+      - "build/_deps/ogg-src/CMakeLists.txt:69 (include)"
+    checks:
+      - "Check size of u_int16_t"
+    directories:
+      source: "C:/Users/Conor/Desktop/GamesEngineering2Assignments/C00301460@setu.ie/Project/Games 3 Project Semester 2/Games 3 Project Semester 2/build/CMakeFiles/CMakeScratch/TryCompile-03m72w"
+      binary: "C:/Users/Conor/Desktop/GamesEngineering2Assignments/C00301460@setu.ie/Project/Games 3 Project Semester 2/Games 3 Project Semester 2/build/CMakeFiles/CMakeScratch/TryCompile-03m72w"
+    cmakeVariables:
+      CMAKE_CXX_STDLIB_MODULES_JSON: ""
+      CMAKE_C_FLAGS: ""
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "C:/Users/Conor/Desktop/GamesEngineering2Assignments/C00301460@setu.ie/Project/Games 3 Project Semester 2/Games 3 Project Semester 2/build/_deps/sfml-src/cmake/Modules/;C:/Users/Conor/Desktop/GamesEngineering2Assignments/C00301460@setu.ie/Project/Games 3 Project Semester 2/Games 3 Project Semester 2/build/_deps/ogg-src/cmake"
+      CMAKE_OSX_DEPLOYMENT_TARGET: "13.0"
+    buildResult:
+      variable: "HAVE_U_INT16_SIZE"
+      cached: true
+      stdout: |
+        Change Dir: 'C:/Users/Conor/Desktop/GamesEngineering2Assignments/C00301460@setu.ie/Project/Games 3 Project Semester 2/Games 3 Project Semester 2/build/CMakeFiles/CMakeScratch/TryCompile-03m72w'
+        
+        Run Build Command(s): C:/msys64/ucrt64/bin/ninja.exe -v cmTC_38aa6
+        [1/2] C:\\msys64\\ucrt64\\bin\\cc.exe    -o CMakeFiles/cmTC_38aa6.dir/U_INT16_SIZE.c.obj -c "C:/Users/Conor/Desktop/GamesEngineering2Assignments/C00301460@setu.ie/Project/Games 3 Project Semester 2/Games 3 Project Semester 2/build/CMakeFiles/CMakeScratch/TryCompile-03m72w/U_INT16_SIZE.c"
+        FAILED: [code=1] CMakeFiles/cmTC_38aa6.dir/U_INT16_SIZE.c.obj 
+        C:\\msys64\\ucrt64\\bin\\cc.exe    -o CMakeFiles/cmTC_38aa6.dir/U_INT16_SIZE.c.obj -c "C:/Users/Conor/Desktop/GamesEngineering2Assignments/C00301460@setu.ie/Project/Games 3 Project Semester 2/Games 3 Project Semester 2/build/CMakeFiles/CMakeScratch/TryCompile-03m72w/U_INT16_SIZE.c"
+        C:/Users/Conor/Desktop/GamesEngineering2Assignments/C00301460@setu.ie/Project/Games 3 Project Semester 2/Games 3 Project Semester 2/build/CMakeFiles/CMakeScratch/TryCompile-03m72w/U_INT16_SIZE.c:27:22: error: 'u_int16_t' undeclared here (not in a function); did you mean 'uint16_t'?
+           27 | #define SIZE (sizeof(u_int16_t))
+              |                      ^~~~~~~~~
+        C:/Users/Conor/Desktop/GamesEngineering2Assignments/C00301460@setu.ie/Project/Games 3 Project Semester 2/Games 3 Project Semester 2/build/CMakeFiles/CMakeScratch/TryCompile-03m72w/U_INT16_SIZE.c:29:12: note: in expansion of macro 'SIZE'
+           29 |   ('0' + ((SIZE / 10000)%10)),
+              |            ^~~~
+        ninja: build stopped: subcommand failed.
+        
+      exitCode: 1
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "C:/msys64/ucrt64/share/cmake/Modules/CheckTypeSize.cmake:348 (try_compile)"
+      - "C:/msys64/ucrt64/share/cmake/Modules/CheckTypeSize.cmake:481 (__check_type_size_impl)"
+      - "build/_deps/ogg-src/cmake/CheckSizes.cmake:6 (check_type_size)"
+      - "build/_deps/ogg-src/CMakeLists.txt:69 (include)"
+    checks:
+      - "Check size of int32_t"
+    directories:
+      source: "C:/Users/Conor/Desktop/GamesEngineering2Assignments/C00301460@setu.ie/Project/Games 3 Project Semester 2/Games 3 Project Semester 2/build/CMakeFiles/CMakeScratch/TryCompile-hzfdjx"
+      binary: "C:/Users/Conor/Desktop/GamesEngineering2Assignments/C00301460@setu.ie/Project/Games 3 Project Semester 2/Games 3 Project Semester 2/build/CMakeFiles/CMakeScratch/TryCompile-hzfdjx"
+    cmakeVariables:
+      CMAKE_CXX_STDLIB_MODULES_JSON: ""
+      CMAKE_C_FLAGS: ""
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "C:/Users/Conor/Desktop/GamesEngineering2Assignments/C00301460@setu.ie/Project/Games 3 Project Semester 2/Games 3 Project Semester 2/build/_deps/sfml-src/cmake/Modules/;C:/Users/Conor/Desktop/GamesEngineering2Assignments/C00301460@setu.ie/Project/Games 3 Project Semester 2/Games 3 Project Semester 2/build/_deps/ogg-src/cmake"
+      CMAKE_OSX_DEPLOYMENT_TARGET: "13.0"
+    buildResult:
+      variable: "HAVE_INT32_SIZE"
+      cached: true
+      stdout: |
+        Change Dir: 'C:/Users/Conor/Desktop/GamesEngineering2Assignments/C00301460@setu.ie/Project/Games 3 Project Semester 2/Games 3 Project Semester 2/build/CMakeFiles/CMakeScratch/TryCompile-hzfdjx'
+        
+        Run Build Command(s): C:/msys64/ucrt64/bin/ninja.exe -v cmTC_cc0d5
+        [1/2] C:\\msys64\\ucrt64\\bin\\cc.exe    -o CMakeFiles/cmTC_cc0d5.dir/INT32_SIZE.c.obj -c "C:/Users/Conor/Desktop/GamesEngineering2Assignments/C00301460@setu.ie/Project/Games 3 Project Semester 2/Games 3 Project Semester 2/build/CMakeFiles/CMakeScratch/TryCompile-hzfdjx/INT32_SIZE.c"
+        [2/2] C:\\WINDOWS\\system32\\cmd.exe /C "cd . && C:\\msys64\\ucrt64\\bin\\cc.exe   CMakeFiles/cmTC_cc0d5.dir/INT32_SIZE.c.obj -o cmTC_cc0d5.exe -Wl,--out-implib,libcmTC_cc0d5.dll.a -Wl,--major-image-version,0,--minor-image-version,0  -lkernel32 -luser32 -lgdi32 -lwinspool -lshell32 -lole32 -loleaut32 -luuid -lcomdlg32 -ladvapi32 && cd ."
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "C:/msys64/ucrt64/share/cmake/Modules/CheckTypeSize.cmake:348 (try_compile)"
+      - "C:/msys64/ucrt64/share/cmake/Modules/CheckTypeSize.cmake:481 (__check_type_size_impl)"
+      - "build/_deps/ogg-src/cmake/CheckSizes.cmake:7 (check_type_size)"
+      - "build/_deps/ogg-src/CMakeLists.txt:69 (include)"
+    checks:
+      - "Check size of uint32_t"
+    directories:
+      source: "C:/Users/Conor/Desktop/GamesEngineering2Assignments/C00301460@setu.ie/Project/Games 3 Project Semester 2/Games 3 Project Semester 2/build/CMakeFiles/CMakeScratch/TryCompile-6hqlmw"
+      binary: "C:/Users/Conor/Desktop/GamesEngineering2Assignments/C00301460@setu.ie/Project/Games 3 Project Semester 2/Games 3 Project Semester 2/build/CMakeFiles/CMakeScratch/TryCompile-6hqlmw"
+    cmakeVariables:
+      CMAKE_CXX_STDLIB_MODULES_JSON: ""
+      CMAKE_C_FLAGS: ""
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "C:/Users/Conor/Desktop/GamesEngineering2Assignments/C00301460@setu.ie/Project/Games 3 Project Semester 2/Games 3 Project Semester 2/build/_deps/sfml-src/cmake/Modules/;C:/Users/Conor/Desktop/GamesEngineering2Assignments/C00301460@setu.ie/Project/Games 3 Project Semester 2/Games 3 Project Semester 2/build/_deps/ogg-src/cmake"
+      CMAKE_OSX_DEPLOYMENT_TARGET: "13.0"
+    buildResult:
+      variable: "HAVE_UINT32_SIZE"
+      cached: true
+      stdout: |
+        Change Dir: 'C:/Users/Conor/Desktop/GamesEngineering2Assignments/C00301460@setu.ie/Project/Games 3 Project Semester 2/Games 3 Project Semester 2/build/CMakeFiles/CMakeScratch/TryCompile-6hqlmw'
+        
+        Run Build Command(s): C:/msys64/ucrt64/bin/ninja.exe -v cmTC_a93e9
+        [1/2] C:\\msys64\\ucrt64\\bin\\cc.exe    -o CMakeFiles/cmTC_a93e9.dir/UINT32_SIZE.c.obj -c "C:/Users/Conor/Desktop/GamesEngineering2Assignments/C00301460@setu.ie/Project/Games 3 Project Semester 2/Games 3 Project Semester 2/build/CMakeFiles/CMakeScratch/TryCompile-6hqlmw/UINT32_SIZE.c"
+        [2/2] C:\\WINDOWS\\system32\\cmd.exe /C "cd . && C:\\msys64\\ucrt64\\bin\\cc.exe   CMakeFiles/cmTC_a93e9.dir/UINT32_SIZE.c.obj -o cmTC_a93e9.exe -Wl,--out-implib,libcmTC_a93e9.dll.a -Wl,--major-image-version,0,--minor-image-version,0  -lkernel32 -luser32 -lgdi32 -lwinspool -lshell32 -lole32 -loleaut32 -luuid -lcomdlg32 -ladvapi32 && cd ."
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "C:/msys64/ucrt64/share/cmake/Modules/CheckTypeSize.cmake:348 (try_compile)"
+      - "C:/msys64/ucrt64/share/cmake/Modules/CheckTypeSize.cmake:481 (__check_type_size_impl)"
+      - "build/_deps/ogg-src/cmake/CheckSizes.cmake:8 (check_type_size)"
+      - "build/_deps/ogg-src/CMakeLists.txt:69 (include)"
+    checks:
+      - "Check size of u_int32_t"
+    directories:
+      source: "C:/Users/Conor/Desktop/GamesEngineering2Assignments/C00301460@setu.ie/Project/Games 3 Project Semester 2/Games 3 Project Semester 2/build/CMakeFiles/CMakeScratch/TryCompile-yxe2os"
+      binary: "C:/Users/Conor/Desktop/GamesEngineering2Assignments/C00301460@setu.ie/Project/Games 3 Project Semester 2/Games 3 Project Semester 2/build/CMakeFiles/CMakeScratch/TryCompile-yxe2os"
+    cmakeVariables:
+      CMAKE_CXX_STDLIB_MODULES_JSON: ""
+      CMAKE_C_FLAGS: ""
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "C:/Users/Conor/Desktop/GamesEngineering2Assignments/C00301460@setu.ie/Project/Games 3 Project Semester 2/Games 3 Project Semester 2/build/_deps/sfml-src/cmake/Modules/;C:/Users/Conor/Desktop/GamesEngineering2Assignments/C00301460@setu.ie/Project/Games 3 Project Semester 2/Games 3 Project Semester 2/build/_deps/ogg-src/cmake"
+      CMAKE_OSX_DEPLOYMENT_TARGET: "13.0"
+    buildResult:
+      variable: "HAVE_U_INT32_SIZE"
+      cached: true
+      stdout: |
+        Change Dir: 'C:/Users/Conor/Desktop/GamesEngineering2Assignments/C00301460@setu.ie/Project/Games 3 Project Semester 2/Games 3 Project Semester 2/build/CMakeFiles/CMakeScratch/TryCompile-yxe2os'
+        
+        Run Build Command(s): C:/msys64/ucrt64/bin/ninja.exe -v cmTC_60626
+        [1/2] C:\\msys64\\ucrt64\\bin\\cc.exe    -o CMakeFiles/cmTC_60626.dir/U_INT32_SIZE.c.obj -c "C:/Users/Conor/Desktop/GamesEngineering2Assignments/C00301460@setu.ie/Project/Games 3 Project Semester 2/Games 3 Project Semester 2/build/CMakeFiles/CMakeScratch/TryCompile-yxe2os/U_INT32_SIZE.c"
+        FAILED: [code=1] CMakeFiles/cmTC_60626.dir/U_INT32_SIZE.c.obj 
+        C:\\msys64\\ucrt64\\bin\\cc.exe    -o CMakeFiles/cmTC_60626.dir/U_INT32_SIZE.c.obj -c "C:/Users/Conor/Desktop/GamesEngineering2Assignments/C00301460@setu.ie/Project/Games 3 Project Semester 2/Games 3 Project Semester 2/build/CMakeFiles/CMakeScratch/TryCompile-yxe2os/U_INT32_SIZE.c"
+        C:/Users/Conor/Desktop/GamesEngineering2Assignments/C00301460@setu.ie/Project/Games 3 Project Semester 2/Games 3 Project Semester 2/build/CMakeFiles/CMakeScratch/TryCompile-yxe2os/U_INT32_SIZE.c:27:22: error: 'u_int32_t' undeclared here (not in a function); did you mean 'uint32_t'?
+           27 | #define SIZE (sizeof(u_int32_t))
+              |                      ^~~~~~~~~
+        C:/Users/Conor/Desktop/GamesEngineering2Assignments/C00301460@setu.ie/Project/Games 3 Project Semester 2/Games 3 Project Semester 2/build/CMakeFiles/CMakeScratch/TryCompile-yxe2os/U_INT32_SIZE.c:29:12: note: in expansion of macro 'SIZE'
+           29 |   ('0' + ((SIZE / 10000)%10)),
+              |            ^~~~
+        ninja: build stopped: subcommand failed.
+        
+      exitCode: 1
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "C:/msys64/ucrt64/share/cmake/Modules/CheckTypeSize.cmake:348 (try_compile)"
+      - "C:/msys64/ucrt64/share/cmake/Modules/CheckTypeSize.cmake:481 (__check_type_size_impl)"
+      - "build/_deps/ogg-src/cmake/CheckSizes.cmake:9 (check_type_size)"
+      - "build/_deps/ogg-src/CMakeLists.txt:69 (include)"
+    checks:
+      - "Check size of int64_t"
+    directories:
+      source: "C:/Users/Conor/Desktop/GamesEngineering2Assignments/C00301460@setu.ie/Project/Games 3 Project Semester 2/Games 3 Project Semester 2/build/CMakeFiles/CMakeScratch/TryCompile-kjqdlt"
+      binary: "C:/Users/Conor/Desktop/GamesEngineering2Assignments/C00301460@setu.ie/Project/Games 3 Project Semester 2/Games 3 Project Semester 2/build/CMakeFiles/CMakeScratch/TryCompile-kjqdlt"
+    cmakeVariables:
+      CMAKE_CXX_STDLIB_MODULES_JSON: ""
+      CMAKE_C_FLAGS: ""
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "C:/Users/Conor/Desktop/GamesEngineering2Assignments/C00301460@setu.ie/Project/Games 3 Project Semester 2/Games 3 Project Semester 2/build/_deps/sfml-src/cmake/Modules/;C:/Users/Conor/Desktop/GamesEngineering2Assignments/C00301460@setu.ie/Project/Games 3 Project Semester 2/Games 3 Project Semester 2/build/_deps/ogg-src/cmake"
+      CMAKE_OSX_DEPLOYMENT_TARGET: "13.0"
+    buildResult:
+      variable: "HAVE_INT64_SIZE"
+      cached: true
+      stdout: |
+        Change Dir: 'C:/Users/Conor/Desktop/GamesEngineering2Assignments/C00301460@setu.ie/Project/Games 3 Project Semester 2/Games 3 Project Semester 2/build/CMakeFiles/CMakeScratch/TryCompile-kjqdlt'
+        
+        Run Build Command(s): C:/msys64/ucrt64/bin/ninja.exe -v cmTC_cdead
+        [1/2] C:\\msys64\\ucrt64\\bin\\cc.exe    -o CMakeFiles/cmTC_cdead.dir/INT64_SIZE.c.obj -c "C:/Users/Conor/Desktop/GamesEngineering2Assignments/C00301460@setu.ie/Project/Games 3 Project Semester 2/Games 3 Project Semester 2/build/CMakeFiles/CMakeScratch/TryCompile-kjqdlt/INT64_SIZE.c"
+        [2/2] C:\\WINDOWS\\system32\\cmd.exe /C "cd . && C:\\msys64\\ucrt64\\bin\\cc.exe   CMakeFiles/cmTC_cdead.dir/INT64_SIZE.c.obj -o cmTC_cdead.exe -Wl,--out-implib,libcmTC_cdead.dll.a -Wl,--major-image-version,0,--minor-image-version,0  -lkernel32 -luser32 -lgdi32 -lwinspool -lshell32 -lole32 -loleaut32 -luuid -lcomdlg32 -ladvapi32 && cd ."
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "C:/msys64/ucrt64/share/cmake/Modules/CheckTypeSize.cmake:348 (try_compile)"
+      - "C:/msys64/ucrt64/share/cmake/Modules/CheckTypeSize.cmake:481 (__check_type_size_impl)"
+      - "build/_deps/ogg-src/cmake/CheckSizes.cmake:10 (check_type_size)"
+      - "build/_deps/ogg-src/CMakeLists.txt:69 (include)"
+    checks:
+      - "Check size of short"
+    directories:
+      source: "C:/Users/Conor/Desktop/GamesEngineering2Assignments/C00301460@setu.ie/Project/Games 3 Project Semester 2/Games 3 Project Semester 2/build/CMakeFiles/CMakeScratch/TryCompile-mcaiut"
+      binary: "C:/Users/Conor/Desktop/GamesEngineering2Assignments/C00301460@setu.ie/Project/Games 3 Project Semester 2/Games 3 Project Semester 2/build/CMakeFiles/CMakeScratch/TryCompile-mcaiut"
+    cmakeVariables:
+      CMAKE_CXX_STDLIB_MODULES_JSON: ""
+      CMAKE_C_FLAGS: ""
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "C:/Users/Conor/Desktop/GamesEngineering2Assignments/C00301460@setu.ie/Project/Games 3 Project Semester 2/Games 3 Project Semester 2/build/_deps/sfml-src/cmake/Modules/;C:/Users/Conor/Desktop/GamesEngineering2Assignments/C00301460@setu.ie/Project/Games 3 Project Semester 2/Games 3 Project Semester 2/build/_deps/ogg-src/cmake"
+      CMAKE_OSX_DEPLOYMENT_TARGET: "13.0"
+    buildResult:
+      variable: "HAVE_SHORT_SIZE"
+      cached: true
+      stdout: |
+        Change Dir: 'C:/Users/Conor/Desktop/GamesEngineering2Assignments/C00301460@setu.ie/Project/Games 3 Project Semester 2/Games 3 Project Semester 2/build/CMakeFiles/CMakeScratch/TryCompile-mcaiut'
+        
+        Run Build Command(s): C:/msys64/ucrt64/bin/ninja.exe -v cmTC_bae07
+        [1/2] C:\\msys64\\ucrt64\\bin\\cc.exe    -o CMakeFiles/cmTC_bae07.dir/SHORT_SIZE.c.obj -c "C:/Users/Conor/Desktop/GamesEngineering2Assignments/C00301460@setu.ie/Project/Games 3 Project Semester 2/Games 3 Project Semester 2/build/CMakeFiles/CMakeScratch/TryCompile-mcaiut/SHORT_SIZE.c"
+        [2/2] C:\\WINDOWS\\system32\\cmd.exe /C "cd . && C:\\msys64\\ucrt64\\bin\\cc.exe   CMakeFiles/cmTC_bae07.dir/SHORT_SIZE.c.obj -o cmTC_bae07.exe -Wl,--out-implib,libcmTC_bae07.dll.a -Wl,--major-image-version,0,--minor-image-version,0  -lkernel32 -luser32 -lgdi32 -lwinspool -lshell32 -lole32 -loleaut32 -luuid -lcomdlg32 -ladvapi32 && cd ."
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "C:/msys64/ucrt64/share/cmake/Modules/CheckTypeSize.cmake:348 (try_compile)"
+      - "C:/msys64/ucrt64/share/cmake/Modules/CheckTypeSize.cmake:481 (__check_type_size_impl)"
+      - "build/_deps/ogg-src/cmake/CheckSizes.cmake:11 (check_type_size)"
+      - "build/_deps/ogg-src/CMakeLists.txt:69 (include)"
+    checks:
+      - "Check size of int"
+    directories:
+      source: "C:/Users/Conor/Desktop/GamesEngineering2Assignments/C00301460@setu.ie/Project/Games 3 Project Semester 2/Games 3 Project Semester 2/build/CMakeFiles/CMakeScratch/TryCompile-03wjdb"
+      binary: "C:/Users/Conor/Desktop/GamesEngineering2Assignments/C00301460@setu.ie/Project/Games 3 Project Semester 2/Games 3 Project Semester 2/build/CMakeFiles/CMakeScratch/TryCompile-03wjdb"
+    cmakeVariables:
+      CMAKE_CXX_STDLIB_MODULES_JSON: ""
+      CMAKE_C_FLAGS: ""
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "C:/Users/Conor/Desktop/GamesEngineering2Assignments/C00301460@setu.ie/Project/Games 3 Project Semester 2/Games 3 Project Semester 2/build/_deps/sfml-src/cmake/Modules/;C:/Users/Conor/Desktop/GamesEngineering2Assignments/C00301460@setu.ie/Project/Games 3 Project Semester 2/Games 3 Project Semester 2/build/_deps/ogg-src/cmake"
+      CMAKE_OSX_DEPLOYMENT_TARGET: "13.0"
+    buildResult:
+      variable: "HAVE_INT_SIZE"
+      cached: true
+      stdout: |
+        Change Dir: 'C:/Users/Conor/Desktop/GamesEngineering2Assignments/C00301460@setu.ie/Project/Games 3 Project Semester 2/Games 3 Project Semester 2/build/CMakeFiles/CMakeScratch/TryCompile-03wjdb'
+        
+        Run Build Command(s): C:/msys64/ucrt64/bin/ninja.exe -v cmTC_79e57
+        [1/2] C:\\msys64\\ucrt64\\bin\\cc.exe    -o CMakeFiles/cmTC_79e57.dir/INT_SIZE.c.obj -c "C:/Users/Conor/Desktop/GamesEngineering2Assignments/C00301460@setu.ie/Project/Games 3 Project Semester 2/Games 3 Project Semester 2/build/CMakeFiles/CMakeScratch/TryCompile-03wjdb/INT_SIZE.c"
+        [2/2] C:\\WINDOWS\\system32\\cmd.exe /C "cd . && C:\\msys64\\ucrt64\\bin\\cc.exe   CMakeFiles/cmTC_79e57.dir/INT_SIZE.c.obj -o cmTC_79e57.exe -Wl,--out-implib,libcmTC_79e57.dll.a -Wl,--major-image-version,0,--minor-image-version,0  -lkernel32 -luser32 -lgdi32 -lwinspool -lshell32 -lole32 -loleaut32 -luuid -lcomdlg32 -ladvapi32 && cd ."
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "C:/msys64/ucrt64/share/cmake/Modules/CheckTypeSize.cmake:348 (try_compile)"
+      - "C:/msys64/ucrt64/share/cmake/Modules/CheckTypeSize.cmake:481 (__check_type_size_impl)"
+      - "build/_deps/ogg-src/cmake/CheckSizes.cmake:12 (check_type_size)"
+      - "build/_deps/ogg-src/CMakeLists.txt:69 (include)"
+    checks:
+      - "Check size of long"
+    directories:
+      source: "C:/Users/Conor/Desktop/GamesEngineering2Assignments/C00301460@setu.ie/Project/Games 3 Project Semester 2/Games 3 Project Semester 2/build/CMakeFiles/CMakeScratch/TryCompile-bwnj4t"
+      binary: "C:/Users/Conor/Desktop/GamesEngineering2Assignments/C00301460@setu.ie/Project/Games 3 Project Semester 2/Games 3 Project Semester 2/build/CMakeFiles/CMakeScratch/TryCompile-bwnj4t"
+    cmakeVariables:
+      CMAKE_CXX_STDLIB_MODULES_JSON: ""
+      CMAKE_C_FLAGS: ""
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "C:/Users/Conor/Desktop/GamesEngineering2Assignments/C00301460@setu.ie/Project/Games 3 Project Semester 2/Games 3 Project Semester 2/build/_deps/sfml-src/cmake/Modules/;C:/Users/Conor/Desktop/GamesEngineering2Assignments/C00301460@setu.ie/Project/Games 3 Project Semester 2/Games 3 Project Semester 2/build/_deps/ogg-src/cmake"
+      CMAKE_OSX_DEPLOYMENT_TARGET: "13.0"
+    buildResult:
+      variable: "HAVE_LONG_SIZE"
+      cached: true
+      stdout: |
+        Change Dir: 'C:/Users/Conor/Desktop/GamesEngineering2Assignments/C00301460@setu.ie/Project/Games 3 Project Semester 2/Games 3 Project Semester 2/build/CMakeFiles/CMakeScratch/TryCompile-bwnj4t'
+        
+        Run Build Command(s): C:/msys64/ucrt64/bin/ninja.exe -v cmTC_480b7
+        [1/2] C:\\msys64\\ucrt64\\bin\\cc.exe    -o CMakeFiles/cmTC_480b7.dir/LONG_SIZE.c.obj -c "C:/Users/Conor/Desktop/GamesEngineering2Assignments/C00301460@setu.ie/Project/Games 3 Project Semester 2/Games 3 Project Semester 2/build/CMakeFiles/CMakeScratch/TryCompile-bwnj4t/LONG_SIZE.c"
+        [2/2] C:\\WINDOWS\\system32\\cmd.exe /C "cd . && C:\\msys64\\ucrt64\\bin\\cc.exe   CMakeFiles/cmTC_480b7.dir/LONG_SIZE.c.obj -o cmTC_480b7.exe -Wl,--out-implib,libcmTC_480b7.dll.a -Wl,--major-image-version,0,--minor-image-version,0  -lkernel32 -luser32 -lgdi32 -lwinspool -lshell32 -lole32 -loleaut32 -luuid -lcomdlg32 -ladvapi32 && cd ."
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "C:/msys64/ucrt64/share/cmake/Modules/CheckTypeSize.cmake:348 (try_compile)"
+      - "C:/msys64/ucrt64/share/cmake/Modules/CheckTypeSize.cmake:481 (__check_type_size_impl)"
+      - "build/_deps/ogg-src/cmake/CheckSizes.cmake:13 (check_type_size)"
+      - "build/_deps/ogg-src/CMakeLists.txt:69 (include)"
+    checks:
+      - "Check size of long long"
+    directories:
+      source: "C:/Users/Conor/Desktop/GamesEngineering2Assignments/C00301460@setu.ie/Project/Games 3 Project Semester 2/Games 3 Project Semester 2/build/CMakeFiles/CMakeScratch/TryCompile-0zh0ed"
+      binary: "C:/Users/Conor/Desktop/GamesEngineering2Assignments/C00301460@setu.ie/Project/Games 3 Project Semester 2/Games 3 Project Semester 2/build/CMakeFiles/CMakeScratch/TryCompile-0zh0ed"
+    cmakeVariables:
+      CMAKE_CXX_STDLIB_MODULES_JSON: ""
+      CMAKE_C_FLAGS: ""
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "C:/Users/Conor/Desktop/GamesEngineering2Assignments/C00301460@setu.ie/Project/Games 3 Project Semester 2/Games 3 Project Semester 2/build/_deps/sfml-src/cmake/Modules/;C:/Users/Conor/Desktop/GamesEngineering2Assignments/C00301460@setu.ie/Project/Games 3 Project Semester 2/Games 3 Project Semester 2/build/_deps/ogg-src/cmake"
+      CMAKE_OSX_DEPLOYMENT_TARGET: "13.0"
+    buildResult:
+      variable: "HAVE_LONG_LONG_SIZE"
+      cached: true
+      stdout: |
+        Change Dir: 'C:/Users/Conor/Desktop/GamesEngineering2Assignments/C00301460@setu.ie/Project/Games 3 Project Semester 2/Games 3 Project Semester 2/build/CMakeFiles/CMakeScratch/TryCompile-0zh0ed'
+        
+        Run Build Command(s): C:/msys64/ucrt64/bin/ninja.exe -v cmTC_507fd
+        [1/2] C:\\msys64\\ucrt64\\bin\\cc.exe    -o CMakeFiles/cmTC_507fd.dir/LONG_LONG_SIZE.c.obj -c "C:/Users/Conor/Desktop/GamesEngineering2Assignments/C00301460@setu.ie/Project/Games 3 Project Semester 2/Games 3 Project Semester 2/build/CMakeFiles/CMakeScratch/TryCompile-0zh0ed/LONG_LONG_SIZE.c"
+        [2/2] C:\\WINDOWS\\system32\\cmd.exe /C "cd . && C:\\msys64\\ucrt64\\bin\\cc.exe   CMakeFiles/cmTC_507fd.dir/LONG_LONG_SIZE.c.obj -o cmTC_507fd.exe -Wl,--out-implib,libcmTC_507fd.dll.a -Wl,--major-image-version,0,--minor-image-version,0  -lkernel32 -luser32 -lgdi32 -lwinspool -lshell32 -lole32 -loleaut32 -luuid -lcomdlg32 -ladvapi32 && cd ."
+        
+      exitCode: 0
+  -
+    kind: "find-v1"
+    backtrace:
+      - "build/_deps/flac-src/CMakeLists.txt:54 (find_program)"
+    mode: "program"
+    variable: "HAVE_GIT"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "git"
+    candidate_directories:
+      - "C:/msys64/ucrt64/bin/"
+      - "C:/msys64/usr/local/bin/"
+      - "C:/msys64/usr/bin/"
+      - "C:/Windows/System32/"
+      - "C:/Windows/"
+      - "C:/Windows/System32/wbem/"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/"
+      - "C:/msys64/usr/bin/site_perl/"
+      - "C:/msys64/usr/bin/vendor_perl/"
+      - "C:/msys64/usr/bin/core_perl/"
+      - "C:/msys64/ucrt64/bin/"
+      - "C:/msys64/ucrt64/sbin/"
+      - "C:/msys64/ucrt64/"
+      - "C:/Program Files/bin/"
+      - "C:/Program Files/sbin/"
+      - "C:/Program Files/"
+      - "C:/Program Files (x86)/bin/"
+      - "C:/Program Files (x86)/sbin/"
+      - "C:/Program Files (x86)/"
+      - "C:/Program Files (x86)/golf_game_tests/bin/"
+      - "C:/Program Files (x86)/golf_game_tests/sbin/"
+      - "C:/Program Files (x86)/golf_game_tests/"
+    searched_directories:
+      - "C:/msys64/ucrt64/bin/git.com"
+      - "C:/msys64/ucrt64/bin/git.exe"
+      - "C:/msys64/ucrt64/bin/git"
+      - "C:/msys64/usr/local/bin/git.com"
+      - "C:/msys64/usr/local/bin/git.exe"
+      - "C:/msys64/usr/local/bin/git"
+      - "C:/msys64/usr/bin/git.com"
+    found: "C:/msys64/usr/bin/git.exe"
+    search_context:
+      ENV{PATH}:
+        - "C:\\msys64\\ucrt64\\bin"
+        - "C:\\msys64\\usr\\local\\bin"
+        - "C:\\msys64\\usr\\bin"
+        - "C:\\msys64\\usr\\bin"
+        - "C:\\Windows\\System32"
+        - "C:\\Windows"
+        - "C:\\Windows\\System32\\Wbem"
+        - "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\msys64\\usr\\bin\\site_perl"
+        - "C:\\msys64\\usr\\bin\\vendor_perl"
+        - "C:\\msys64\\usr\\bin\\core_perl"
+      CMAKE_INSTALL_PREFIX: "C:/Program Files (x86)/golf_game_tests"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "C:/msys64/ucrt64"
+        - "C:/Program Files"
+        - "C:/Program Files (x86)"
+        - "C:/msys64/ucrt64"
+        - "C:/Program Files (x86)/golf_game_tests"
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "C:/msys64/ucrt64/share/cmake/Modules/Internal/CheckSourceCompiles.cmake:104 (try_compile)"
+      - "C:/msys64/ucrt64/share/cmake/Modules/CheckCSourceCompiles.cmake:103 (cmake_check_source_compiles)"
+      - "build/_deps/flac-src/cmake/UseSystemExtensions.cmake:3 (check_c_source_compiles)"
+      - "build/_deps/flac-src/CMakeLists.txt:107 (include)"
+    checks:
+      - "Performing Test HAVE_MBSTATE"
+    directories:
+      source: "C:/Users/Conor/Desktop/GamesEngineering2Assignments/C00301460@setu.ie/Project/Games 3 Project Semester 2/Games 3 Project Semester 2/build/CMakeFiles/CMakeScratch/TryCompile-ar0irc"
+      binary: "C:/Users/Conor/Desktop/GamesEngineering2Assignments/C00301460@setu.ie/Project/Games 3 Project Semester 2/Games 3 Project Semester 2/build/CMakeFiles/CMakeScratch/TryCompile-ar0irc"
+    cmakeVariables:
+      CMAKE_CXX_STDLIB_MODULES_JSON: ""
+      CMAKE_C_FLAGS: "-Wall -Wextra -Wstrict-prototypes -Wmissing-prototypes -Waggregate-return -Wcast-align -Wnested-externs -Wshadow -Wundef -Wmissing-declarations -Winline "
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "C:/Users/Conor/Desktop/GamesEngineering2Assignments/C00301460@setu.ie/Project/Games 3 Project Semester 2/Games 3 Project Semester 2/build/_deps/sfml-src/cmake/Modules/;C:/Users/Conor/Desktop/GamesEngineering2Assignments/C00301460@setu.ie/Project/Games 3 Project Semester 2/Games 3 Project Semester 2/build/_deps/flac-src/cmake"
+      CMAKE_OSX_DEPLOYMENT_TARGET: "13.0"
+    buildResult:
+      variable: "HAVE_MBSTATE"
+      cached: true
+      stdout: |
+        Change Dir: 'C:/Users/Conor/Desktop/GamesEngineering2Assignments/C00301460@setu.ie/Project/Games 3 Project Semester 2/Games 3 Project Semester 2/build/CMakeFiles/CMakeScratch/TryCompile-ar0irc'
+        
+        Run Build Command(s): C:/msys64/ucrt64/bin/ninja.exe -v cmTC_3ab96
+        [1/2] C:\\msys64\\ucrt64\\bin\\cc.exe -DHAVE_MBSTATE  -Wall -Wextra -Wstrict-prototypes -Wmissing-prototypes -Waggregate-return -Wcast-align -Wnested-externs -Wshadow -Wundef -Wmissing-declarations -Winline -o CMakeFiles/cmTC_3ab96.dir/src.c.obj -c "C:/Users/Conor/Desktop/GamesEngineering2Assignments/C00301460@setu.ie/Project/Games 3 Project Semester 2/Games 3 Project Semester 2/build/CMakeFiles/CMakeScratch/TryCompile-ar0irc/src.c"
+        [2/2] C:\\WINDOWS\\system32\\cmd.exe /C "cd . && C:\\msys64\\ucrt64\\bin\\cc.exe -Wall -Wextra -Wstrict-prototypes -Wmissing-prototypes -Waggregate-return -Wcast-align -Wnested-externs -Wshadow -Wundef -Wmissing-declarations -Winline  CMakeFiles/cmTC_3ab96.dir/src.c.obj -o cmTC_3ab96.exe -Wl,--out-implib,libcmTC_3ab96.dll.a -Wl,--major-image-version,0,--minor-image-version,0  -lkernel32 -luser32 -lgdi32 -lwinspool -lshell32 -lole32 -loleaut32 -luuid -lcomdlg32 -ladvapi32 && cd ."
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "C:/msys64/ucrt64/share/cmake/Modules/Internal/CheckSourceCompiles.cmake:104 (try_compile)"
+      - "C:/msys64/ucrt64/share/cmake/Modules/CheckCSourceCompiles.cmake:103 (cmake_check_source_compiles)"
+      - "build/_deps/flac-src/cmake/UseSystemExtensions.cmake:16 (check_c_source_compiles)"
+      - "build/_deps/flac-src/CMakeLists.txt:107 (include)"
+    checks:
+      - "Performing Test DODEFINE_EXTENSIONS"
+    directories:
+      source: "C:/Users/Conor/Desktop/GamesEngineering2Assignments/C00301460@setu.ie/Project/Games 3 Project Semester 2/Games 3 Project Semester 2/build/CMakeFiles/CMakeScratch/TryCompile-2antii"
+      binary: "C:/Users/Conor/Desktop/GamesEngineering2Assignments/C00301460@setu.ie/Project/Games 3 Project Semester 2/Games 3 Project Semester 2/build/CMakeFiles/CMakeScratch/TryCompile-2antii"
+    cmakeVariables:
+      CMAKE_CXX_STDLIB_MODULES_JSON: ""
+      CMAKE_C_FLAGS: "-Wall -Wextra -Wstrict-prototypes -Wmissing-prototypes -Waggregate-return -Wcast-align -Wnested-externs -Wshadow -Wundef -Wmissing-declarations -Winline "
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "C:/Users/Conor/Desktop/GamesEngineering2Assignments/C00301460@setu.ie/Project/Games 3 Project Semester 2/Games 3 Project Semester 2/build/_deps/sfml-src/cmake/Modules/;C:/Users/Conor/Desktop/GamesEngineering2Assignments/C00301460@setu.ie/Project/Games 3 Project Semester 2/Games 3 Project Semester 2/build/_deps/flac-src/cmake"
+      CMAKE_OSX_DEPLOYMENT_TARGET: "13.0"
+    buildResult:
+      variable: "DODEFINE_EXTENSIONS"
+      cached: true
+      stdout: |
+        Change Dir: 'C:/Users/Conor/Desktop/GamesEngineering2Assignments/C00301460@setu.ie/Project/Games 3 Project Semester 2/Games 3 Project Semester 2/build/CMakeFiles/CMakeScratch/TryCompile-2antii'
+        
+        Run Build Command(s): C:/msys64/ucrt64/bin/ninja.exe -v cmTC_5aafd
+        [1/2] C:\\msys64\\ucrt64\\bin\\cc.exe -DDODEFINE_EXTENSIONS  -Wall -Wextra -Wstrict-prototypes -Wmissing-prototypes -Waggregate-return -Wcast-align -Wnested-externs -Wshadow -Wundef -Wmissing-declarations -Winline -o CMakeFiles/cmTC_5aafd.dir/src.c.obj -c "C:/Users/Conor/Desktop/GamesEngineering2Assignments/C00301460@setu.ie/Project/Games 3 Project Semester 2/Games 3 Project Semester 2/build/CMakeFiles/CMakeScratch/TryCompile-2antii/src.c"
+        [2/2] C:\\WINDOWS\\system32\\cmd.exe /C "cd . && C:\\msys64\\ucrt64\\bin\\cc.exe -Wall -Wextra -Wstrict-prototypes -Wmissing-prototypes -Waggregate-return -Wcast-align -Wnested-externs -Wshadow -Wundef -Wmissing-declarations -Winline  CMakeFiles/cmTC_5aafd.dir/src.c.obj -o cmTC_5aafd.exe -Wl,--out-implib,libcmTC_5aafd.dll.a -Wl,--major-image-version,0,--minor-image-version,0  -lkernel32 -luser32 -lgdi32 -lwinspool -lshell32 -lole32 -loleaut32 -luuid -lcomdlg32 -ladvapi32 && cd ."
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "C:/msys64/ucrt64/share/cmake/Modules/CheckIncludeFile.cmake:174 (try_compile)"
+      - "build/_deps/flac-src/CMakeLists.txt:111 (check_include_file)"
+    checks:
+      - "Looking for byteswap.h"
+    directories:
+      source: "C:/Users/Conor/Desktop/GamesEngineering2Assignments/C00301460@setu.ie/Project/Games 3 Project Semester 2/Games 3 Project Semester 2/build/CMakeFiles/CMakeScratch/TryCompile-cnut8k"
+      binary: "C:/Users/Conor/Desktop/GamesEngineering2Assignments/C00301460@setu.ie/Project/Games 3 Project Semester 2/Games 3 Project Semester 2/build/CMakeFiles/CMakeScratch/TryCompile-cnut8k"
+    cmakeVariables:
+      CMAKE_CXX_STDLIB_MODULES_JSON: ""
+      CMAKE_C_FLAGS: "-Wall -Wextra -Wstrict-prototypes -Wmissing-prototypes -Waggregate-return -Wcast-align -Wnested-externs -Wshadow -Wundef -Wmissing-declarations -Winline "
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "C:/Users/Conor/Desktop/GamesEngineering2Assignments/C00301460@setu.ie/Project/Games 3 Project Semester 2/Games 3 Project Semester 2/build/_deps/sfml-src/cmake/Modules/;C:/Users/Conor/Desktop/GamesEngineering2Assignments/C00301460@setu.ie/Project/Games 3 Project Semester 2/Games 3 Project Semester 2/build/_deps/flac-src/cmake"
+      CMAKE_OSX_DEPLOYMENT_TARGET: "13.0"
+    buildResult:
+      variable: "HAVE_BYTESWAP_H"
+      cached: true
+      stdout: |
+        Change Dir: 'C:/Users/Conor/Desktop/GamesEngineering2Assignments/C00301460@setu.ie/Project/Games 3 Project Semester 2/Games 3 Project Semester 2/build/CMakeFiles/CMakeScratch/TryCompile-cnut8k'
+        
+        Run Build Command(s): C:/msys64/ucrt64/bin/ninja.exe -v cmTC_4edcb
+        [1/2] C:\\msys64\\ucrt64\\bin\\cc.exe   -Wall -Wextra -Wstrict-prototypes -Wmissing-prototypes -Waggregate-return -Wcast-align -Wnested-externs -Wshadow -Wundef -Wmissing-declarations -Winline -o CMakeFiles/cmTC_4edcb.dir/CheckIncludeFile.c.obj -c "C:/Users/Conor/Desktop/GamesEngineering2Assignments/C00301460@setu.ie/Project/Games 3 Project Semester 2/Games 3 Project Semester 2/build/CMakeFiles/CMakeScratch/TryCompile-cnut8k/CheckIncludeFile.c"
+        FAILED: [code=1] CMakeFiles/cmTC_4edcb.dir/CheckIncludeFile.c.obj 
+        C:\\msys64\\ucrt64\\bin\\cc.exe   -Wall -Wextra -Wstrict-prototypes -Wmissing-prototypes -Waggregate-return -Wcast-align -Wnested-externs -Wshadow -Wundef -Wmissing-declarations -Winline -o CMakeFiles/cmTC_4edcb.dir/CheckIncludeFile.c.obj -c "C:/Users/Conor/Desktop/GamesEngineering2Assignments/C00301460@setu.ie/Project/Games 3 Project Semester 2/Games 3 Project Semester 2/build/CMakeFiles/CMakeScratch/TryCompile-cnut8k/CheckIncludeFile.c"
+        C:/Users/Conor/Desktop/GamesEngineering2Assignments/C00301460@setu.ie/Project/Games 3 Project Semester 2/Games 3 Project Semester 2/build/CMakeFiles/CMakeScratch/TryCompile-cnut8k/CheckIncludeFile.c:1:10: fatal error: byteswap.h: No such file or directory
+            1 | #include <byteswap.h>
+              |          ^~~~~~~~~~~~
+        compilation terminated.
+        ninja: build stopped: subcommand failed.
+        
+      exitCode: 1
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "C:/msys64/ucrt64/share/cmake/Modules/CheckIncludeFile.cmake:174 (try_compile)"
+      - "build/_deps/flac-src/CMakeLists.txt:112 (check_include_file)"
+    checks:
+      - "Looking for inttypes.h"
+    directories:
+      source: "C:/Users/Conor/Desktop/GamesEngineering2Assignments/C00301460@setu.ie/Project/Games 3 Project Semester 2/Games 3 Project Semester 2/build/CMakeFiles/CMakeScratch/TryCompile-pqekxk"
+      binary: "C:/Users/Conor/Desktop/GamesEngineering2Assignments/C00301460@setu.ie/Project/Games 3 Project Semester 2/Games 3 Project Semester 2/build/CMakeFiles/CMakeScratch/TryCompile-pqekxk"
+    cmakeVariables:
+      CMAKE_CXX_STDLIB_MODULES_JSON: ""
+      CMAKE_C_FLAGS: "-Wall -Wextra -Wstrict-prototypes -Wmissing-prototypes -Waggregate-return -Wcast-align -Wnested-externs -Wshadow -Wundef -Wmissing-declarations -Winline "
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "C:/Users/Conor/Desktop/GamesEngineering2Assignments/C00301460@setu.ie/Project/Games 3 Project Semester 2/Games 3 Project Semester 2/build/_deps/sfml-src/cmake/Modules/;C:/Users/Conor/Desktop/GamesEngineering2Assignments/C00301460@setu.ie/Project/Games 3 Project Semester 2/Games 3 Project Semester 2/build/_deps/flac-src/cmake"
+      CMAKE_OSX_DEPLOYMENT_TARGET: "13.0"
+    buildResult:
+      variable: "HAVE_INTTYPES_H"
+      cached: true
+      stdout: |
+        Change Dir: 'C:/Users/Conor/Desktop/GamesEngineering2Assignments/C00301460@setu.ie/Project/Games 3 Project Semester 2/Games 3 Project Semester 2/build/CMakeFiles/CMakeScratch/TryCompile-pqekxk'
+        
+        Run Build Command(s): C:/msys64/ucrt64/bin/ninja.exe -v cmTC_fcdd4
+        [1/2] C:\\msys64\\ucrt64\\bin\\cc.exe   -Wall -Wextra -Wstrict-prototypes -Wmissing-prototypes -Waggregate-return -Wcast-align -Wnested-externs -Wshadow -Wundef -Wmissing-declarations -Winline -o CMakeFiles/cmTC_fcdd4.dir/CheckIncludeFile.c.obj -c "C:/Users/Conor/Desktop/GamesEngineering2Assignments/C00301460@setu.ie/Project/Games 3 Project Semester 2/Games 3 Project Semester 2/build/CMakeFiles/CMakeScratch/TryCompile-pqekxk/CheckIncludeFile.c"
+        [2/2] C:\\WINDOWS\\system32\\cmd.exe /C "cd . && C:\\msys64\\ucrt64\\bin\\cc.exe -Wall -Wextra -Wstrict-prototypes -Wmissing-prototypes -Waggregate-return -Wcast-align -Wnested-externs -Wshadow -Wundef -Wmissing-declarations -Winline  CMakeFiles/cmTC_fcdd4.dir/CheckIncludeFile.c.obj -o cmTC_fcdd4.exe -Wl,--out-implib,libcmTC_fcdd4.dll.a -Wl,--major-image-version,0,--minor-image-version,0  -lkernel32 -luser32 -lgdi32 -lwinspool -lshell32 -lole32 -loleaut32 -luuid -lcomdlg32 -ladvapi32 && cd ."
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "C:/msys64/ucrt64/share/cmake/Modules/CheckIncludeFile.cmake:174 (try_compile)"
+      - "build/_deps/flac-src/CMakeLists.txt:114 (check_include_file)"
+    checks:
+      - "Looking for stdbool.h"
+    directories:
+      source: "C:/Users/Conor/Desktop/GamesEngineering2Assignments/C00301460@setu.ie/Project/Games 3 Project Semester 2/Games 3 Project Semester 2/build/CMakeFiles/CMakeScratch/TryCompile-ddpnrg"
+      binary: "C:/Users/Conor/Desktop/GamesEngineering2Assignments/C00301460@setu.ie/Project/Games 3 Project Semester 2/Games 3 Project Semester 2/build/CMakeFiles/CMakeScratch/TryCompile-ddpnrg"
+    cmakeVariables:
+      CMAKE_CXX_STDLIB_MODULES_JSON: ""
+      CMAKE_C_FLAGS: "-Wall -Wextra -Wstrict-prototypes -Wmissing-prototypes -Waggregate-return -Wcast-align -Wnested-externs -Wshadow -Wundef -Wmissing-declarations -Winline "
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "C:/Users/Conor/Desktop/GamesEngineering2Assignments/C00301460@setu.ie/Project/Games 3 Project Semester 2/Games 3 Project Semester 2/build/_deps/sfml-src/cmake/Modules/;C:/Users/Conor/Desktop/GamesEngineering2Assignments/C00301460@setu.ie/Project/Games 3 Project Semester 2/Games 3 Project Semester 2/build/_deps/flac-src/cmake"
+      CMAKE_OSX_DEPLOYMENT_TARGET: "13.0"
+    buildResult:
+      variable: "HAVE_STDBOOL_H"
+      cached: true
+      stdout: |
+        Change Dir: 'C:/Users/Conor/Desktop/GamesEngineering2Assignments/C00301460@setu.ie/Project/Games 3 Project Semester 2/Games 3 Project Semester 2/build/CMakeFiles/CMakeScratch/TryCompile-ddpnrg'
+        
+        Run Build Command(s): C:/msys64/ucrt64/bin/ninja.exe -v cmTC_d314e
+        [1/2] C:\\msys64\\ucrt64\\bin\\cc.exe   -Wall -Wextra -Wstrict-prototypes -Wmissing-prototypes -Waggregate-return -Wcast-align -Wnested-externs -Wshadow -Wundef -Wmissing-declarations -Winline -o CMakeFiles/cmTC_d314e.dir/CheckIncludeFile.c.obj -c "C:/Users/Conor/Desktop/GamesEngineering2Assignments/C00301460@setu.ie/Project/Games 3 Project Semester 2/Games 3 Project Semester 2/build/CMakeFiles/CMakeScratch/TryCompile-ddpnrg/CheckIncludeFile.c"
+        [2/2] C:\\WINDOWS\\system32\\cmd.exe /C "cd . && C:\\msys64\\ucrt64\\bin\\cc.exe -Wall -Wextra -Wstrict-prototypes -Wmissing-prototypes -Waggregate-return -Wcast-align -Wnested-externs -Wshadow -Wundef -Wmissing-declarations -Winline  CMakeFiles/cmTC_d314e.dir/CheckIncludeFile.c.obj -o cmTC_d314e.exe -Wl,--out-implib,libcmTC_d314e.dll.a -Wl,--major-image-version,0,--minor-image-version,0  -lkernel32 -luser32 -lgdi32 -lwinspool -lshell32 -lole32 -loleaut32 -luuid -lcomdlg32 -ladvapi32 && cd ."
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "C:/msys64/ucrt64/share/cmake/Modules/CheckIncludeFile.cmake:174 (try_compile)"
+      - "build/_deps/flac-src/CMakeLists.txt:115 (check_include_file)"
+    checks:
+      - "Looking for arm_neon.h"
+    directories:
+      source: "C:/Users/Conor/Desktop/GamesEngineering2Assignments/C00301460@setu.ie/Project/Games 3 Project Semester 2/Games 3 Project Semester 2/build/CMakeFiles/CMakeScratch/TryCompile-81qlvm"
+      binary: "C:/Users/Conor/Desktop/GamesEngineering2Assignments/C00301460@setu.ie/Project/Games 3 Project Semester 2/Games 3 Project Semester 2/build/CMakeFiles/CMakeScratch/TryCompile-81qlvm"
+    cmakeVariables:
+      CMAKE_CXX_STDLIB_MODULES_JSON: ""
+      CMAKE_C_FLAGS: "-Wall -Wextra -Wstrict-prototypes -Wmissing-prototypes -Waggregate-return -Wcast-align -Wnested-externs -Wshadow -Wundef -Wmissing-declarations -Winline "
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "C:/Users/Conor/Desktop/GamesEngineering2Assignments/C00301460@setu.ie/Project/Games 3 Project Semester 2/Games 3 Project Semester 2/build/_deps/sfml-src/cmake/Modules/;C:/Users/Conor/Desktop/GamesEngineering2Assignments/C00301460@setu.ie/Project/Games 3 Project Semester 2/Games 3 Project Semester 2/build/_deps/flac-src/cmake"
+      CMAKE_OSX_DEPLOYMENT_TARGET: "13.0"
+    buildResult:
+      variable: "FLAC__HAS_NEONINTRIN"
+      cached: true
+      stdout: |
+        Change Dir: 'C:/Users/Conor/Desktop/GamesEngineering2Assignments/C00301460@setu.ie/Project/Games 3 Project Semester 2/Games 3 Project Semester 2/build/CMakeFiles/CMakeScratch/TryCompile-81qlvm'
+        
+        Run Build Command(s): C:/msys64/ucrt64/bin/ninja.exe -v cmTC_bddcf
+        [1/2] C:\\msys64\\ucrt64\\bin\\cc.exe   -Wall -Wextra -Wstrict-prototypes -Wmissing-prototypes -Waggregate-return -Wcast-align -Wnested-externs -Wshadow -Wundef -Wmissing-declarations -Winline -o CMakeFiles/cmTC_bddcf.dir/CheckIncludeFile.c.obj -c "C:/Users/Conor/Desktop/GamesEngineering2Assignments/C00301460@setu.ie/Project/Games 3 Project Semester 2/Games 3 Project Semester 2/build/CMakeFiles/CMakeScratch/TryCompile-81qlvm/CheckIncludeFile.c"
+        FAILED: [code=1] CMakeFiles/cmTC_bddcf.dir/CheckIncludeFile.c.obj 
+        C:\\msys64\\ucrt64\\bin\\cc.exe   -Wall -Wextra -Wstrict-prototypes -Wmissing-prototypes -Waggregate-return -Wcast-align -Wnested-externs -Wshadow -Wundef -Wmissing-declarations -Winline -o CMakeFiles/cmTC_bddcf.dir/CheckIncludeFile.c.obj -c "C:/Users/Conor/Desktop/GamesEngineering2Assignments/C00301460@setu.ie/Project/Games 3 Project Semester 2/Games 3 Project Semester 2/build/CMakeFiles/CMakeScratch/TryCompile-81qlvm/CheckIncludeFile.c"
+        C:/Users/Conor/Desktop/GamesEngineering2Assignments/C00301460@setu.ie/Project/Games 3 Project Semester 2/Games 3 Project Semester 2/build/CMakeFiles/CMakeScratch/TryCompile-81qlvm/CheckIncludeFile.c:1:10: fatal error: arm_neon.h: No such file or directory
+            1 | #include <arm_neon.h>
+              |          ^~~~~~~~~~~~
+        compilation terminated.
+        ninja: build stopped: subcommand failed.
+        
+      exitCode: 1
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "C:/msys64/ucrt64/share/cmake/Modules/CheckIncludeFile.cmake:174 (try_compile)"
+      - "build/_deps/flac-src/CMakeLists.txt:124 (check_include_file)"
+    checks:
+      - "Looking for x86intrin.h"
+    directories:
+      source: "C:/Users/Conor/Desktop/GamesEngineering2Assignments/C00301460@setu.ie/Project/Games 3 Project Semester 2/Games 3 Project Semester 2/build/CMakeFiles/CMakeScratch/TryCompile-yjv9vu"
+      binary: "C:/Users/Conor/Desktop/GamesEngineering2Assignments/C00301460@setu.ie/Project/Games 3 Project Semester 2/Games 3 Project Semester 2/build/CMakeFiles/CMakeScratch/TryCompile-yjv9vu"
+    cmakeVariables:
+      CMAKE_CXX_STDLIB_MODULES_JSON: ""
+      CMAKE_C_FLAGS: "-Wall -Wextra -Wstrict-prototypes -Wmissing-prototypes -Waggregate-return -Wcast-align -Wnested-externs -Wshadow -Wundef -Wmissing-declarations -Winline "
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "C:/Users/Conor/Desktop/GamesEngineering2Assignments/C00301460@setu.ie/Project/Games 3 Project Semester 2/Games 3 Project Semester 2/build/_deps/sfml-src/cmake/Modules/;C:/Users/Conor/Desktop/GamesEngineering2Assignments/C00301460@setu.ie/Project/Games 3 Project Semester 2/Games 3 Project Semester 2/build/_deps/flac-src/cmake"
+      CMAKE_OSX_DEPLOYMENT_TARGET: "13.0"
+    buildResult:
+      variable: "FLAC__HAS_X86INTRIN"
+      cached: true
+      stdout: |
+        Change Dir: 'C:/Users/Conor/Desktop/GamesEngineering2Assignments/C00301460@setu.ie/Project/Games 3 Project Semester 2/Games 3 Project Semester 2/build/CMakeFiles/CMakeScratch/TryCompile-yjv9vu'
+        
+        Run Build Command(s): C:/msys64/ucrt64/bin/ninja.exe -v cmTC_3213b
+        [1/2] C:\\msys64\\ucrt64\\bin\\cc.exe   -Wall -Wextra -Wstrict-prototypes -Wmissing-prototypes -Waggregate-return -Wcast-align -Wnested-externs -Wshadow -Wundef -Wmissing-declarations -Winline -o CMakeFiles/cmTC_3213b.dir/CheckIncludeFile.c.obj -c "C:/Users/Conor/Desktop/GamesEngineering2Assignments/C00301460@setu.ie/Project/Games 3 Project Semester 2/Games 3 Project Semester 2/build/CMakeFiles/CMakeScratch/TryCompile-yjv9vu/CheckIncludeFile.c"
+        [2/2] C:\\WINDOWS\\system32\\cmd.exe /C "cd . && C:\\msys64\\ucrt64\\bin\\cc.exe -Wall -Wextra -Wstrict-prototypes -Wmissing-prototypes -Waggregate-return -Wcast-align -Wnested-externs -Wshadow -Wundef -Wmissing-declarations -Winline  CMakeFiles/cmTC_3213b.dir/CheckIncludeFile.c.obj -o cmTC_3213b.exe -Wl,--out-implib,libcmTC_3213b.dll.a -Wl,--major-image-version,0,--minor-image-version,0  -lkernel32 -luser32 -lgdi32 -lwinspool -lshell32 -lole32 -loleaut32 -luuid -lcomdlg32 -ladvapi32 && cd ."
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "C:/msys64/ucrt64/share/cmake/Modules/CheckFunctionExists.cmake:167 (try_compile)"
+      - "build/_deps/flac-src/CMakeLists.txt:127 (check_function_exists)"
+    checks:
+      - "Looking for fseeko"
+    directories:
+      source: "C:/Users/Conor/Desktop/GamesEngineering2Assignments/C00301460@setu.ie/Project/Games 3 Project Semester 2/Games 3 Project Semester 2/build/CMakeFiles/CMakeScratch/TryCompile-k8c13i"
+      binary: "C:/Users/Conor/Desktop/GamesEngineering2Assignments/C00301460@setu.ie/Project/Games 3 Project Semester 2/Games 3 Project Semester 2/build/CMakeFiles/CMakeScratch/TryCompile-k8c13i"
+    cmakeVariables:
+      CMAKE_CXX_STDLIB_MODULES_JSON: ""
+      CMAKE_C_FLAGS: "-Wall -Wextra -Wstrict-prototypes -Wmissing-prototypes -Waggregate-return -Wcast-align -Wnested-externs -Wshadow -Wundef -Wmissing-declarations -Winline "
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "C:/Users/Conor/Desktop/GamesEngineering2Assignments/C00301460@setu.ie/Project/Games 3 Project Semester 2/Games 3 Project Semester 2/build/_deps/sfml-src/cmake/Modules/;C:/Users/Conor/Desktop/GamesEngineering2Assignments/C00301460@setu.ie/Project/Games 3 Project Semester 2/Games 3 Project Semester 2/build/_deps/flac-src/cmake"
+      CMAKE_OSX_DEPLOYMENT_TARGET: "13.0"
+    buildResult:
+      variable: "HAVE_FSEEKO"
+      cached: true
+      stdout: |
+        Change Dir: 'C:/Users/Conor/Desktop/GamesEngineering2Assignments/C00301460@setu.ie/Project/Games 3 Project Semester 2/Games 3 Project Semester 2/build/CMakeFiles/CMakeScratch/TryCompile-k8c13i'
+        
+        Run Build Command(s): C:/msys64/ucrt64/bin/ninja.exe -v cmTC_4b11b
+        [1/2] C:\\msys64\\ucrt64\\bin\\cc.exe   -Wall -Wextra -Wstrict-prototypes -Wmissing-prototypes -Waggregate-return -Wcast-align -Wnested-externs -Wshadow -Wundef -Wmissing-declarations -Winline  -DCHECK_FUNCTION_EXISTS=fseeko -o CMakeFiles/cmTC_4b11b.dir/CheckFunctionExists.c.obj -c "C:/Users/Conor/Desktop/GamesEngineering2Assignments/C00301460@setu.ie/Project/Games 3 Project Semester 2/Games 3 Project Semester 2/build/CMakeFiles/CMakeScratch/TryCompile-k8c13i/CheckFunctionExists.c"
+        [2/2] C:\\WINDOWS\\system32\\cmd.exe /C "cd . && C:\\msys64\\ucrt64\\bin\\cc.exe -Wall -Wextra -Wstrict-prototypes -Wmissing-prototypes -Waggregate-return -Wcast-align -Wnested-externs -Wshadow -Wundef -Wmissing-declarations -Winline  -DCHECK_FUNCTION_EXISTS=fseeko  CMakeFiles/cmTC_4b11b.dir/CheckFunctionExists.c.obj -o cmTC_4b11b.exe -Wl,--out-implib,libcmTC_4b11b.dll.a -Wl,--major-image-version,0,--minor-image-version,0  -lkernel32 -luser32 -lgdi32 -lwinspool -lshell32 -lole32 -loleaut32 -luuid -lcomdlg32 -ladvapi32 && cd ."
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "C:/msys64/ucrt64/share/cmake/Modules/Internal/CheckSourceCompiles.cmake:104 (try_compile)"
+      - "C:/msys64/ucrt64/share/cmake/Modules/CheckCSourceCompiles.cmake:103 (cmake_check_source_compiles)"
+      - "build/_deps/flac-src/CMakeLists.txt:129 (check_c_source_compiles)"
+    checks:
+      - "Performing Test HAVE_BSWAP16"
+    directories:
+      source: "C:/Users/Conor/Desktop/GamesEngineering2Assignments/C00301460@setu.ie/Project/Games 3 Project Semester 2/Games 3 Project Semester 2/build/CMakeFiles/CMakeScratch/TryCompile-tfz1eb"
+      binary: "C:/Users/Conor/Desktop/GamesEngineering2Assignments/C00301460@setu.ie/Project/Games 3 Project Semester 2/Games 3 Project Semester 2/build/CMakeFiles/CMakeScratch/TryCompile-tfz1eb"
+    cmakeVariables:
+      CMAKE_CXX_STDLIB_MODULES_JSON: ""
+      CMAKE_C_FLAGS: "-Wall -Wextra -Wstrict-prototypes -Wmissing-prototypes -Waggregate-return -Wcast-align -Wnested-externs -Wshadow -Wundef -Wmissing-declarations -Winline "
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "C:/Users/Conor/Desktop/GamesEngineering2Assignments/C00301460@setu.ie/Project/Games 3 Project Semester 2/Games 3 Project Semester 2/build/_deps/sfml-src/cmake/Modules/;C:/Users/Conor/Desktop/GamesEngineering2Assignments/C00301460@setu.ie/Project/Games 3 Project Semester 2/Games 3 Project Semester 2/build/_deps/flac-src/cmake"
+      CMAKE_OSX_DEPLOYMENT_TARGET: "13.0"
+    buildResult:
+      variable: "HAVE_BSWAP16"
+      cached: true
+      stdout: |
+        Change Dir: 'C:/Users/Conor/Desktop/GamesEngineering2Assignments/C00301460@setu.ie/Project/Games 3 Project Semester 2/Games 3 Project Semester 2/build/CMakeFiles/CMakeScratch/TryCompile-tfz1eb'
+        
+        Run Build Command(s): C:/msys64/ucrt64/bin/ninja.exe -v cmTC_0c2e0
+        [1/2] C:\\msys64\\ucrt64\\bin\\cc.exe -DHAVE_BSWAP16  -Wall -Wextra -Wstrict-prototypes -Wmissing-prototypes -Waggregate-return -Wcast-align -Wnested-externs -Wshadow -Wundef -Wmissing-declarations -Winline -o CMakeFiles/cmTC_0c2e0.dir/src.c.obj -c "C:/Users/Conor/Desktop/GamesEngineering2Assignments/C00301460@setu.ie/Project/Games 3 Project Semester 2/Games 3 Project Semester 2/build/CMakeFiles/CMakeScratch/TryCompile-tfz1eb/src.c"
+        [2/2] C:\\WINDOWS\\system32\\cmd.exe /C "cd . && C:\\msys64\\ucrt64\\bin\\cc.exe -Wall -Wextra -Wstrict-prototypes -Wmissing-prototypes -Waggregate-return -Wcast-align -Wnested-externs -Wshadow -Wundef -Wmissing-declarations -Winline  CMakeFiles/cmTC_0c2e0.dir/src.c.obj -o cmTC_0c2e0.exe -Wl,--out-implib,libcmTC_0c2e0.dll.a -Wl,--major-image-version,0,--minor-image-version,0  -lkernel32 -luser32 -lgdi32 -lwinspool -lshell32 -lole32 -loleaut32 -luuid -lcomdlg32 -ladvapi32 && cd ."
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "C:/msys64/ucrt64/share/cmake/Modules/Internal/CheckSourceCompiles.cmake:104 (try_compile)"
+      - "C:/msys64/ucrt64/share/cmake/Modules/CheckCSourceCompiles.cmake:103 (cmake_check_source_compiles)"
+      - "build/_deps/flac-src/CMakeLists.txt:130 (check_c_source_compiles)"
+    checks:
+      - "Performing Test HAVE_BSWAP32"
+    directories:
+      source: "C:/Users/Conor/Desktop/GamesEngineering2Assignments/C00301460@setu.ie/Project/Games 3 Project Semester 2/Games 3 Project Semester 2/build/CMakeFiles/CMakeScratch/TryCompile-mhxr77"
+      binary: "C:/Users/Conor/Desktop/GamesEngineering2Assignments/C00301460@setu.ie/Project/Games 3 Project Semester 2/Games 3 Project Semester 2/build/CMakeFiles/CMakeScratch/TryCompile-mhxr77"
+    cmakeVariables:
+      CMAKE_CXX_STDLIB_MODULES_JSON: ""
+      CMAKE_C_FLAGS: "-Wall -Wextra -Wstrict-prototypes -Wmissing-prototypes -Waggregate-return -Wcast-align -Wnested-externs -Wshadow -Wundef -Wmissing-declarations -Winline "
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "C:/Users/Conor/Desktop/GamesEngineering2Assignments/C00301460@setu.ie/Project/Games 3 Project Semester 2/Games 3 Project Semester 2/build/_deps/sfml-src/cmake/Modules/;C:/Users/Conor/Desktop/GamesEngineering2Assignments/C00301460@setu.ie/Project/Games 3 Project Semester 2/Games 3 Project Semester 2/build/_deps/flac-src/cmake"
+      CMAKE_OSX_DEPLOYMENT_TARGET: "13.0"
+    buildResult:
+      variable: "HAVE_BSWAP32"
+      cached: true
+      stdout: |
+        Change Dir: 'C:/Users/Conor/Desktop/GamesEngineering2Assignments/C00301460@setu.ie/Project/Games 3 Project Semester 2/Games 3 Project Semester 2/build/CMakeFiles/CMakeScratch/TryCompile-mhxr77'
+        
+        Run Build Command(s): C:/msys64/ucrt64/bin/ninja.exe -v cmTC_29eb0
+        [1/2] C:\\msys64\\ucrt64\\bin\\cc.exe -DHAVE_BSWAP32  -Wall -Wextra -Wstrict-prototypes -Wmissing-prototypes -Waggregate-return -Wcast-align -Wnested-externs -Wshadow -Wundef -Wmissing-declarations -Winline -o CMakeFiles/cmTC_29eb0.dir/src.c.obj -c "C:/Users/Conor/Desktop/GamesEngineering2Assignments/C00301460@setu.ie/Project/Games 3 Project Semester 2/Games 3 Project Semester 2/build/CMakeFiles/CMakeScratch/TryCompile-mhxr77/src.c"
+        [2/2] C:\\WINDOWS\\system32\\cmd.exe /C "cd . && C:\\msys64\\ucrt64\\bin\\cc.exe -Wall -Wextra -Wstrict-prototypes -Wmissing-prototypes -Waggregate-return -Wcast-align -Wnested-externs -Wshadow -Wundef -Wmissing-declarations -Winline  CMakeFiles/cmTC_29eb0.dir/src.c.obj -o cmTC_29eb0.exe -Wl,--out-implib,libcmTC_29eb0.dll.a -Wl,--major-image-version,0,--minor-image-version,0  -lkernel32 -luser32 -lgdi32 -lwinspool -lshell32 -lole32 -loleaut32 -luuid -lcomdlg32 -ladvapi32 && cd ."
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "C:/msys64/ucrt64/share/cmake/Modules/Internal/CheckSourceCompiles.cmake:104 (try_compile)"
+      - "C:/msys64/ucrt64/share/cmake/Modules/CheckCSourceCompiles.cmake:103 (cmake_check_source_compiles)"
+      - "build/_deps/flac-src/CMakeLists.txt:131 (check_c_source_compiles)"
+    checks:
+      - "Performing Test HAVE_LANGINFO_CODESET"
+    directories:
+      source: "C:/Users/Conor/Desktop/GamesEngineering2Assignments/C00301460@setu.ie/Project/Games 3 Project Semester 2/Games 3 Project Semester 2/build/CMakeFiles/CMakeScratch/TryCompile-ztuagz"
+      binary: "C:/Users/Conor/Desktop/GamesEngineering2Assignments/C00301460@setu.ie/Project/Games 3 Project Semester 2/Games 3 Project Semester 2/build/CMakeFiles/CMakeScratch/TryCompile-ztuagz"
+    cmakeVariables:
+      CMAKE_CXX_STDLIB_MODULES_JSON: ""
+      CMAKE_C_FLAGS: "-Wall -Wextra -Wstrict-prototypes -Wmissing-prototypes -Waggregate-return -Wcast-align -Wnested-externs -Wshadow -Wundef -Wmissing-declarations -Winline "
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "C:/Users/Conor/Desktop/GamesEngineering2Assignments/C00301460@setu.ie/Project/Games 3 Project Semester 2/Games 3 Project Semester 2/build/_deps/sfml-src/cmake/Modules/;C:/Users/Conor/Desktop/GamesEngineering2Assignments/C00301460@setu.ie/Project/Games 3 Project Semester 2/Games 3 Project Semester 2/build/_deps/flac-src/cmake"
+      CMAKE_OSX_DEPLOYMENT_TARGET: "13.0"
+    buildResult:
+      variable: "HAVE_LANGINFO_CODESET"
+      cached: true
+      stdout: |
+        Change Dir: 'C:/Users/Conor/Desktop/GamesEngineering2Assignments/C00301460@setu.ie/Project/Games 3 Project Semester 2/Games 3 Project Semester 2/build/CMakeFiles/CMakeScratch/TryCompile-ztuagz'
+        
+        Run Build Command(s): C:/msys64/ucrt64/bin/ninja.exe -v cmTC_c9b7a
+        [1/2] C:\\msys64\\ucrt64\\bin\\cc.exe -DHAVE_LANGINFO_CODESET  -Wall -Wextra -Wstrict-prototypes -Wmissing-prototypes -Waggregate-return -Wcast-align -Wnested-externs -Wshadow -Wundef -Wmissing-declarations -Winline -o CMakeFiles/cmTC_c9b7a.dir/src.c.obj -c "C:/Users/Conor/Desktop/GamesEngineering2Assignments/C00301460@setu.ie/Project/Games 3 Project Semester 2/Games 3 Project Semester 2/build/CMakeFiles/CMakeScratch/TryCompile-ztuagz/src.c"
+        FAILED: [code=1] CMakeFiles/cmTC_c9b7a.dir/src.c.obj 
+        C:\\msys64\\ucrt64\\bin\\cc.exe -DHAVE_LANGINFO_CODESET  -Wall -Wextra -Wstrict-prototypes -Wmissing-prototypes -Waggregate-return -Wcast-align -Wnested-externs -Wshadow -Wundef -Wmissing-declarations -Winline -o CMakeFiles/cmTC_c9b7a.dir/src.c.obj -c "C:/Users/Conor/Desktop/GamesEngineering2Assignments/C00301460@setu.ie/Project/Games 3 Project Semester 2/Games 3 Project Semester 2/build/CMakeFiles/CMakeScratch/TryCompile-ztuagz/src.c"
+        C:/Users/Conor/Desktop/GamesEngineering2Assignments/C00301460@setu.ie/Project/Games 3 Project Semester 2/Games 3 Project Semester 2/build/CMakeFiles/CMakeScratch/TryCompile-ztuagz/src.c:2:14: fatal error: langinfo.h: No such file or directory
+            2 |     #include <langinfo.h>
+              |              ^~~~~~~~~~~~
+        compilation terminated.
+        ninja: build stopped: subcommand failed.
+        
+      exitCode: 1
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "C:/msys64/ucrt64/share/cmake/Modules/Internal/CheckSourceCompiles.cmake:104 (try_compile)"
+      - "C:/msys64/ucrt64/share/cmake/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
+      - "C:/msys64/ucrt64/share/cmake/Modules/CheckCCompilerFlag.cmake:105 (cmake_check_compiler_flag)"
+      - "build/_deps/flac-src/CMakeLists.txt:142 (check_c_compiler_flag)"
+    checks:
+      - "Performing Test HAVE_WERROR_FLAG"
+    directories:
+      source: "C:/Users/Conor/Desktop/GamesEngineering2Assignments/C00301460@setu.ie/Project/Games 3 Project Semester 2/Games 3 Project Semester 2/build/CMakeFiles/CMakeScratch/TryCompile-oriaev"
+      binary: "C:/Users/Conor/Desktop/GamesEngineering2Assignments/C00301460@setu.ie/Project/Games 3 Project Semester 2/Games 3 Project Semester 2/build/CMakeFiles/CMakeScratch/TryCompile-oriaev"
+    cmakeVariables:
+      CMAKE_CXX_STDLIB_MODULES_JSON: ""
+      CMAKE_C_FLAGS: "-Wall -Wextra -Wstrict-prototypes -Wmissing-prototypes -Waggregate-return -Wcast-align -Wnested-externs -Wshadow -Wundef -Wmissing-declarations -Winline "
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "C:/Users/Conor/Desktop/GamesEngineering2Assignments/C00301460@setu.ie/Project/Games 3 Project Semester 2/Games 3 Project Semester 2/build/_deps/sfml-src/cmake/Modules/;C:/Users/Conor/Desktop/GamesEngineering2Assignments/C00301460@setu.ie/Project/Games 3 Project Semester 2/Games 3 Project Semester 2/build/_deps/flac-src/cmake"
+      CMAKE_OSX_DEPLOYMENT_TARGET: "13.0"
+    buildResult:
+      variable: "HAVE_WERROR_FLAG"
+      cached: true
+      stdout: |
+        Change Dir: 'C:/Users/Conor/Desktop/GamesEngineering2Assignments/C00301460@setu.ie/Project/Games 3 Project Semester 2/Games 3 Project Semester 2/build/CMakeFiles/CMakeScratch/TryCompile-oriaev'
+        
+        Run Build Command(s): C:/msys64/ucrt64/bin/ninja.exe -v cmTC_91a85
+        [1/2] C:\\msys64\\ucrt64\\bin\\cc.exe -DHAVE_WERROR_FLAG  -Wall -Wextra -Wstrict-prototypes -Wmissing-prototypes -Waggregate-return -Wcast-align -Wnested-externs -Wshadow -Wundef -Wmissing-declarations -Winline     -Werror -o CMakeFiles/cmTC_91a85.dir/src.c.obj -c "C:/Users/Conor/Desktop/GamesEngineering2Assignments/C00301460@setu.ie/Project/Games 3 Project Semester 2/Games 3 Project Semester 2/build/CMakeFiles/CMakeScratch/TryCompile-oriaev/src.c"
+        [2/2] C:\\WINDOWS\\system32\\cmd.exe /C "cd . && C:\\msys64\\ucrt64\\bin\\cc.exe -Wall -Wextra -Wstrict-prototypes -Wmissing-prototypes -Waggregate-return -Wcast-align -Wnested-externs -Wshadow -Wundef -Wmissing-declarations -Winline  CMakeFiles/cmTC_91a85.dir/src.c.obj -o cmTC_91a85.exe -Wl,--out-implib,libcmTC_91a85.dll.a -Wl,--major-image-version,0,--minor-image-version,0  -lkernel32 -luser32 -lgdi32 -lwinspool -lshell32 -lole32 -loleaut32 -luuid -lcomdlg32 -ladvapi32 && cd ."
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "C:/msys64/ucrt64/share/cmake/Modules/Internal/CheckSourceCompiles.cmake:104 (try_compile)"
+      - "C:/msys64/ucrt64/share/cmake/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
+      - "C:/msys64/ucrt64/share/cmake/Modules/CheckCCompilerFlag.cmake:105 (cmake_check_compiler_flag)"
+      - "build/_deps/flac-src/CMakeLists.txt:143 (check_c_compiler_flag)"
+    checks:
+      - "Performing Test HAVE_DECL_AFTER_STMT_FLAG"
+    directories:
+      source: "C:/Users/Conor/Desktop/GamesEngineering2Assignments/C00301460@setu.ie/Project/Games 3 Project Semester 2/Games 3 Project Semester 2/build/CMakeFiles/CMakeScratch/TryCompile-pb4b4o"
+      binary: "C:/Users/Conor/Desktop/GamesEngineering2Assignments/C00301460@setu.ie/Project/Games 3 Project Semester 2/Games 3 Project Semester 2/build/CMakeFiles/CMakeScratch/TryCompile-pb4b4o"
+    cmakeVariables:
+      CMAKE_CXX_STDLIB_MODULES_JSON: ""
+      CMAKE_C_FLAGS: "-Wall -Wextra -Wstrict-prototypes -Wmissing-prototypes -Waggregate-return -Wcast-align -Wnested-externs -Wshadow -Wundef -Wmissing-declarations -Winline "
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "C:/Users/Conor/Desktop/GamesEngineering2Assignments/C00301460@setu.ie/Project/Games 3 Project Semester 2/Games 3 Project Semester 2/build/_deps/sfml-src/cmake/Modules/;C:/Users/Conor/Desktop/GamesEngineering2Assignments/C00301460@setu.ie/Project/Games 3 Project Semester 2/Games 3 Project Semester 2/build/_deps/flac-src/cmake"
+      CMAKE_OSX_DEPLOYMENT_TARGET: "13.0"
+    buildResult:
+      variable: "HAVE_DECL_AFTER_STMT_FLAG"
+      cached: true
+      stdout: |
+        Change Dir: 'C:/Users/Conor/Desktop/GamesEngineering2Assignments/C00301460@setu.ie/Project/Games 3 Project Semester 2/Games 3 Project Semester 2/build/CMakeFiles/CMakeScratch/TryCompile-pb4b4o'
+        
+        Run Build Command(s): C:/msys64/ucrt64/bin/ninja.exe -v cmTC_818d4
+        [1/2] C:\\msys64\\ucrt64\\bin\\cc.exe -DHAVE_DECL_AFTER_STMT_FLAG  -Wall -Wextra -Wstrict-prototypes -Wmissing-prototypes -Waggregate-return -Wcast-align -Wnested-externs -Wshadow -Wundef -Wmissing-declarations -Winline     -Wdeclaration-after-statement -o CMakeFiles/cmTC_818d4.dir/src.c.obj -c "C:/Users/Conor/Desktop/GamesEngineering2Assignments/C00301460@setu.ie/Project/Games 3 Project Semester 2/Games 3 Project Semester 2/build/CMakeFiles/CMakeScratch/TryCompile-pb4b4o/src.c"
+        [2/2] C:\\WINDOWS\\system32\\cmd.exe /C "cd . && C:\\msys64\\ucrt64\\bin\\cc.exe -Wall -Wextra -Wstrict-prototypes -Wmissing-prototypes -Waggregate-return -Wcast-align -Wnested-externs -Wshadow -Wundef -Wmissing-declarations -Winline  CMakeFiles/cmTC_818d4.dir/src.c.obj -o cmTC_818d4.exe -Wl,--out-implib,libcmTC_818d4.dll.a -Wl,--major-image-version,0,--minor-image-version,0  -lkernel32 -luser32 -lgdi32 -lwinspool -lshell32 -lole32 -loleaut32 -luuid -lcomdlg32 -ladvapi32 && cd ."
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "C:/msys64/ucrt64/share/cmake/Modules/Internal/CheckSourceCompiles.cmake:104 (try_compile)"
+      - "C:/msys64/ucrt64/share/cmake/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
+      - "C:/msys64/ucrt64/share/cmake/Modules/CheckCCompilerFlag.cmake:105 (cmake_check_compiler_flag)"
+      - "build/_deps/flac-src/CMakeLists.txt:144 (check_c_compiler_flag)"
+    checks:
+      - "Performing Test HAVE_STACKREALIGN_FLAG"
+    directories:
+      source: "C:/Users/Conor/Desktop/GamesEngineering2Assignments/C00301460@setu.ie/Project/Games 3 Project Semester 2/Games 3 Project Semester 2/build/CMakeFiles/CMakeScratch/TryCompile-1kge7z"
+      binary: "C:/Users/Conor/Desktop/GamesEngineering2Assignments/C00301460@setu.ie/Project/Games 3 Project Semester 2/Games 3 Project Semester 2/build/CMakeFiles/CMakeScratch/TryCompile-1kge7z"
+    cmakeVariables:
+      CMAKE_CXX_STDLIB_MODULES_JSON: ""
+      CMAKE_C_FLAGS: "-Wall -Wextra -Wstrict-prototypes -Wmissing-prototypes -Waggregate-return -Wcast-align -Wnested-externs -Wshadow -Wundef -Wmissing-declarations -Winline "
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "C:/Users/Conor/Desktop/GamesEngineering2Assignments/C00301460@setu.ie/Project/Games 3 Project Semester 2/Games 3 Project Semester 2/build/_deps/sfml-src/cmake/Modules/;C:/Users/Conor/Desktop/GamesEngineering2Assignments/C00301460@setu.ie/Project/Games 3 Project Semester 2/Games 3 Project Semester 2/build/_deps/flac-src/cmake"
+      CMAKE_OSX_DEPLOYMENT_TARGET: "13.0"
+    buildResult:
+      variable: "HAVE_STACKREALIGN_FLAG"
+      cached: true
+      stdout: |
+        Change Dir: 'C:/Users/Conor/Desktop/GamesEngineering2Assignments/C00301460@setu.ie/Project/Games 3 Project Semester 2/Games 3 Project Semester 2/build/CMakeFiles/CMakeScratch/TryCompile-1kge7z'
+        
+        Run Build Command(s): C:/msys64/ucrt64/bin/ninja.exe -v cmTC_a3fe5
+        [1/2] C:\\msys64\\ucrt64\\bin\\cc.exe -DHAVE_STACKREALIGN_FLAG  -Wall -Wextra -Wstrict-prototypes -Wmissing-prototypes -Waggregate-return -Wcast-align -Wnested-externs -Wshadow -Wundef -Wmissing-declarations -Winline     -mstackrealign -o CMakeFiles/cmTC_a3fe5.dir/src.c.obj -c "C:/Users/Conor/Desktop/GamesEngineering2Assignments/C00301460@setu.ie/Project/Games 3 Project Semester 2/Games 3 Project Semester 2/build/CMakeFiles/CMakeScratch/TryCompile-1kge7z/src.c"
+        [2/2] C:\\WINDOWS\\system32\\cmd.exe /C "cd . && C:\\msys64\\ucrt64\\bin\\cc.exe -Wall -Wextra -Wstrict-prototypes -Wmissing-prototypes -Waggregate-return -Wcast-align -Wnested-externs -Wshadow -Wundef -Wmissing-declarations -Winline  CMakeFiles/cmTC_a3fe5.dir/src.c.obj -o cmTC_a3fe5.exe -Wl,--out-implib,libcmTC_a3fe5.dll.a -Wl,--major-image-version,0,--minor-image-version,0  -lkernel32 -luser32 -lgdi32 -lwinspool -lshell32 -lole32 -loleaut32 -luuid -lcomdlg32 -ladvapi32 && cd ."
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "C:/msys64/ucrt64/share/cmake/Modules/Internal/CheckSourceCompiles.cmake:104 (try_compile)"
+      - "C:/msys64/ucrt64/share/cmake/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
+      - "C:/msys64/ucrt64/share/cmake/Modules/CheckCXXCompilerFlag.cmake:103 (cmake_check_compiler_flag)"
+      - "build/_deps/flac-src/CMakeLists.txt:145 (check_cxx_compiler_flag)"
+    checks:
+      - "Performing Test HAVE_WEFFCXX_FLAG"
+    directories:
+      source: "C:/Users/Conor/Desktop/GamesEngineering2Assignments/C00301460@setu.ie/Project/Games 3 Project Semester 2/Games 3 Project Semester 2/build/CMakeFiles/CMakeScratch/TryCompile-4t656h"
+      binary: "C:/Users/Conor/Desktop/GamesEngineering2Assignments/C00301460@setu.ie/Project/Games 3 Project Semester 2/Games 3 Project Semester 2/build/CMakeFiles/CMakeScratch/TryCompile-4t656h"
+    cmakeVariables:
+      CMAKE_CXX_FLAGS: "-Wall -Wextra -Wcast-align -Wshadow -Wwrite-strings -Wctor-dtor-privacy -Wnon-virtual-dtor -Wreorder -Wsign-promo -Wundef "
+      CMAKE_CXX_FLAGS_DEBUG: "-g"
+      CMAKE_CXX_STDLIB_MODULES_JSON: ""
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "C:/Users/Conor/Desktop/GamesEngineering2Assignments/C00301460@setu.ie/Project/Games 3 Project Semester 2/Games 3 Project Semester 2/build/_deps/sfml-src/cmake/Modules/;C:/Users/Conor/Desktop/GamesEngineering2Assignments/C00301460@setu.ie/Project/Games 3 Project Semester 2/Games 3 Project Semester 2/build/_deps/flac-src/cmake"
+      CMAKE_OSX_DEPLOYMENT_TARGET: "13.0"
+    buildResult:
+      variable: "HAVE_WEFFCXX_FLAG"
+      cached: true
+      stdout: |
+        Change Dir: 'C:/Users/Conor/Desktop/GamesEngineering2Assignments/C00301460@setu.ie/Project/Games 3 Project Semester 2/Games 3 Project Semester 2/build/CMakeFiles/CMakeScratch/TryCompile-4t656h'
+        
+        Run Build Command(s): C:/msys64/ucrt64/bin/ninja.exe -v cmTC_e4ebe
+        [1/2] C:\\msys64\\ucrt64\\bin\\c++.exe -DHAVE_WEFFCXX_FLAG  -Wall -Wextra -Wcast-align -Wshadow -Wwrite-strings -Wctor-dtor-privacy -Wnon-virtual-dtor -Wreorder -Wsign-promo -Wundef   -std=gnu++17   -Weffc++ -o CMakeFiles/cmTC_e4ebe.dir/src.cxx.obj -c "C:/Users/Conor/Desktop/GamesEngineering2Assignments/C00301460@setu.ie/Project/Games 3 Project Semester 2/Games 3 Project Semester 2/build/CMakeFiles/CMakeScratch/TryCompile-4t656h/src.cxx"
+        [2/2] C:\\WINDOWS\\system32\\cmd.exe /C "cd . && C:\\msys64\\ucrt64\\bin\\c++.exe -Wall -Wextra -Wcast-align -Wshadow -Wwrite-strings -Wctor-dtor-privacy -Wnon-virtual-dtor -Wreorder -Wsign-promo -Wundef  CMakeFiles/cmTC_e4ebe.dir/src.cxx.obj -o cmTC_e4ebe.exe -Wl,--out-implib,libcmTC_e4ebe.dll.a -Wl,--major-image-version,0,--minor-image-version,0  -lkernel32 -luser32 -lgdi32 -lwinspool -lshell32 -lole32 -loleaut32 -luuid -lcomdlg32 -ladvapi32 && cd ."
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "C:/msys64/ucrt64/share/cmake/Modules/CheckIncludeFile.cmake:174 (try_compile)"
+      - "build/_deps/flac-src/src/libFLAC/CMakeLists.txt:3 (check_include_file)"
+    checks:
+      - "Looking for cpuid.h"
+    directories:
+      source: "C:/Users/Conor/Desktop/GamesEngineering2Assignments/C00301460@setu.ie/Project/Games 3 Project Semester 2/Games 3 Project Semester 2/build/CMakeFiles/CMakeScratch/TryCompile-jiqoj4"
+      binary: "C:/Users/Conor/Desktop/GamesEngineering2Assignments/C00301460@setu.ie/Project/Games 3 Project Semester 2/Games 3 Project Semester 2/build/CMakeFiles/CMakeScratch/TryCompile-jiqoj4"
+    cmakeVariables:
+      CMAKE_CXX_STDLIB_MODULES_JSON: ""
+      CMAKE_C_FLAGS: "-Wall -Wextra -Wstrict-prototypes -Wmissing-prototypes -Waggregate-return -Wcast-align -Wnested-externs -Wshadow -Wundef -Wmissing-declarations -Winline "
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "C:/Users/Conor/Desktop/GamesEngineering2Assignments/C00301460@setu.ie/Project/Games 3 Project Semester 2/Games 3 Project Semester 2/build/_deps/sfml-src/cmake/Modules/;C:/Users/Conor/Desktop/GamesEngineering2Assignments/C00301460@setu.ie/Project/Games 3 Project Semester 2/Games 3 Project Semester 2/build/_deps/flac-src/cmake"
+      CMAKE_OSX_DEPLOYMENT_TARGET: "13.0"
+    buildResult:
+      variable: "HAVE_CPUID_H"
+      cached: true
+      stdout: |
+        Change Dir: 'C:/Users/Conor/Desktop/GamesEngineering2Assignments/C00301460@setu.ie/Project/Games 3 Project Semester 2/Games 3 Project Semester 2/build/CMakeFiles/CMakeScratch/TryCompile-jiqoj4'
+        
+        Run Build Command(s): C:/msys64/ucrt64/bin/ninja.exe -v cmTC_8936b
+        [1/2] C:\\msys64\\ucrt64\\bin\\cc.exe   -Wall -Wextra -Wstrict-prototypes -Wmissing-prototypes -Waggregate-return -Wcast-align -Wnested-externs -Wshadow -Wundef -Wmissing-declarations -Winline -o CMakeFiles/cmTC_8936b.dir/CheckIncludeFile.c.obj -c "C:/Users/Conor/Desktop/GamesEngineering2Assignments/C00301460@setu.ie/Project/Games 3 Project Semester 2/Games 3 Project Semester 2/build/CMakeFiles/CMakeScratch/TryCompile-jiqoj4/CheckIncludeFile.c"
+        [2/2] C:\\WINDOWS\\system32\\cmd.exe /C "cd . && C:\\msys64\\ucrt64\\bin\\cc.exe -Wall -Wextra -Wstrict-prototypes -Wmissing-prototypes -Waggregate-return -Wcast-align -Wnested-externs -Wshadow -Wundef -Wmissing-declarations -Winline  CMakeFiles/cmTC_8936b.dir/CheckIncludeFile.c.obj -o cmTC_8936b.exe -Wl,--out-implib,libcmTC_8936b.dll.a -Wl,--major-image-version,0,--minor-image-version,0  -lkernel32 -luser32 -lgdi32 -lwinspool -lshell32 -lole32 -loleaut32 -luuid -lcomdlg32 -ladvapi32 && cd ."
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "C:/msys64/ucrt64/share/cmake/Modules/CheckIncludeFile.cmake:174 (try_compile)"
+      - "build/_deps/flac-src/src/libFLAC/CMakeLists.txt:4 (check_include_file)"
+    checks:
+      - "Looking for sys/param.h"
+    directories:
+      source: "C:/Users/Conor/Desktop/GamesEngineering2Assignments/C00301460@setu.ie/Project/Games 3 Project Semester 2/Games 3 Project Semester 2/build/CMakeFiles/CMakeScratch/TryCompile-y5bd5p"
+      binary: "C:/Users/Conor/Desktop/GamesEngineering2Assignments/C00301460@setu.ie/Project/Games 3 Project Semester 2/Games 3 Project Semester 2/build/CMakeFiles/CMakeScratch/TryCompile-y5bd5p"
+    cmakeVariables:
+      CMAKE_CXX_STDLIB_MODULES_JSON: ""
+      CMAKE_C_FLAGS: "-Wall -Wextra -Wstrict-prototypes -Wmissing-prototypes -Waggregate-return -Wcast-align -Wnested-externs -Wshadow -Wundef -Wmissing-declarations -Winline "
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "C:/Users/Conor/Desktop/GamesEngineering2Assignments/C00301460@setu.ie/Project/Games 3 Project Semester 2/Games 3 Project Semester 2/build/_deps/sfml-src/cmake/Modules/;C:/Users/Conor/Desktop/GamesEngineering2Assignments/C00301460@setu.ie/Project/Games 3 Project Semester 2/Games 3 Project Semester 2/build/_deps/flac-src/cmake"
+      CMAKE_OSX_DEPLOYMENT_TARGET: "13.0"
+    buildResult:
+      variable: "HAVE_SYS_PARAM_H"
+      cached: true
+      stdout: |
+        Change Dir: 'C:/Users/Conor/Desktop/GamesEngineering2Assignments/C00301460@setu.ie/Project/Games 3 Project Semester 2/Games 3 Project Semester 2/build/CMakeFiles/CMakeScratch/TryCompile-y5bd5p'
+        
+        Run Build Command(s): C:/msys64/ucrt64/bin/ninja.exe -v cmTC_abe37
+        [1/2] C:\\msys64\\ucrt64\\bin\\cc.exe   -Wall -Wextra -Wstrict-prototypes -Wmissing-prototypes -Waggregate-return -Wcast-align -Wnested-externs -Wshadow -Wundef -Wmissing-declarations -Winline -o CMakeFiles/cmTC_abe37.dir/CheckIncludeFile.c.obj -c "C:/Users/Conor/Desktop/GamesEngineering2Assignments/C00301460@setu.ie/Project/Games 3 Project Semester 2/Games 3 Project Semester 2/build/CMakeFiles/CMakeScratch/TryCompile-y5bd5p/CheckIncludeFile.c"
+        [2/2] C:\\WINDOWS\\system32\\cmd.exe /C "cd . && C:\\msys64\\ucrt64\\bin\\cc.exe -Wall -Wextra -Wstrict-prototypes -Wmissing-prototypes -Waggregate-return -Wcast-align -Wnested-externs -Wshadow -Wundef -Wmissing-declarations -Winline  CMakeFiles/cmTC_abe37.dir/CheckIncludeFile.c.obj -o cmTC_abe37.exe -Wl,--out-implib,libcmTC_abe37.dll.a -Wl,--major-image-version,0,--minor-image-version,0  -lkernel32 -luser32 -lgdi32 -lwinspool -lshell32 -lole32 -loleaut32 -luuid -lcomdlg32 -ladvapi32 && cd ."
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "C:/msys64/ucrt64/share/cmake/Modules/CheckFunctionExists.cmake:167 (try_compile)"
+      - "build/_deps/flac-src/src/libFLAC/CMakeLists.txt:7 (check_function_exists)"
+    checks:
+      - "Looking for lround"
+    directories:
+      source: "C:/Users/Conor/Desktop/GamesEngineering2Assignments/C00301460@setu.ie/Project/Games 3 Project Semester 2/Games 3 Project Semester 2/build/CMakeFiles/CMakeScratch/TryCompile-e58wa2"
+      binary: "C:/Users/Conor/Desktop/GamesEngineering2Assignments/C00301460@setu.ie/Project/Games 3 Project Semester 2/Games 3 Project Semester 2/build/CMakeFiles/CMakeScratch/TryCompile-e58wa2"
+    cmakeVariables:
+      CMAKE_CXX_STDLIB_MODULES_JSON: ""
+      CMAKE_C_FLAGS: "-Wall -Wextra -Wstrict-prototypes -Wmissing-prototypes -Waggregate-return -Wcast-align -Wnested-externs -Wshadow -Wundef -Wmissing-declarations -Winline "
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "C:/Users/Conor/Desktop/GamesEngineering2Assignments/C00301460@setu.ie/Project/Games 3 Project Semester 2/Games 3 Project Semester 2/build/_deps/sfml-src/cmake/Modules/;C:/Users/Conor/Desktop/GamesEngineering2Assignments/C00301460@setu.ie/Project/Games 3 Project Semester 2/Games 3 Project Semester 2/build/_deps/flac-src/cmake"
+      CMAKE_OSX_DEPLOYMENT_TARGET: "13.0"
+    buildResult:
+      variable: "HAVE_LROUND"
+      cached: true
+      stdout: |
+        Change Dir: 'C:/Users/Conor/Desktop/GamesEngineering2Assignments/C00301460@setu.ie/Project/Games 3 Project Semester 2/Games 3 Project Semester 2/build/CMakeFiles/CMakeScratch/TryCompile-e58wa2'
+        
+        Run Build Command(s): C:/msys64/ucrt64/bin/ninja.exe -v cmTC_f5220
+        [1/2] C:\\msys64\\ucrt64\\bin\\cc.exe   -Wall -Wextra -Wstrict-prototypes -Wmissing-prototypes -Waggregate-return -Wcast-align -Wnested-externs -Wshadow -Wundef -Wmissing-declarations -Winline  -DCHECK_FUNCTION_EXISTS=lround -o CMakeFiles/cmTC_f5220.dir/CheckFunctionExists.c.obj -c "C:/Users/Conor/Desktop/GamesEngineering2Assignments/C00301460@setu.ie/Project/Games 3 Project Semester 2/Games 3 Project Semester 2/build/CMakeFiles/CMakeScratch/TryCompile-e58wa2/CheckFunctionExists.c"
+        <command-line>: warning: conflicting types for built-in function 'lround'; expected 'long int(double)' [-Wbuiltin-declaration-mismatch]
+        C:/Users/Conor/Desktop/GamesEngineering2Assignments/C00301460@setu.ie/Project/Games 3 Project Semester 2/Games 3 Project Semester 2/build/CMakeFiles/CMakeScratch/TryCompile-e58wa2/CheckFunctionExists.c:7:3: note: in expansion of macro 'CHECK_FUNCTION_EXISTS'
+            7 |   CHECK_FUNCTION_EXISTS(void);
+              |   ^~~~~~~~~~~~~~~~~~~~~
+        C:/Users/Conor/Desktop/GamesEngineering2Assignments/C00301460@setu.ie/Project/Games 3 Project Semester 2/Games 3 Project Semester 2/build/CMakeFiles/CMakeScratch/TryCompile-e58wa2/CheckFunctionExists.c:1:1: note: 'lround' is declared in header '<math.h>'
+          +++ |+#include <math.h>
+            1 | #ifdef CHECK_FUNCTION_EXISTS
+        [2/2] C:\\WINDOWS\\system32\\cmd.exe /C "cd . && C:\\msys64\\ucrt64\\bin\\cc.exe -Wall -Wextra -Wstrict-prototypes -Wmissing-prototypes -Waggregate-return -Wcast-align -Wnested-externs -Wshadow -Wundef -Wmissing-declarations -Winline  -DCHECK_FUNCTION_EXISTS=lround  CMakeFiles/cmTC_f5220.dir/CheckFunctionExists.c.obj -o cmTC_f5220.exe -Wl,--out-implib,libcmTC_f5220.dll.a -Wl,--major-image-version,0,--minor-image-version,0  -lm  -lkernel32 -luser32 -lgdi32 -lwinspool -lshell32 -lole32 -loleaut32 -luuid -lcomdlg32 -ladvapi32 && cd ."
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "build/_deps/flac-src/cmake/CheckCPUArch.cmake:6 (try_compile)"
+      - "build/_deps/flac-src/cmake/CheckCPUArch.cmake:18 (_CHECK_CPU_ARCH)"
+      - "build/_deps/flac-src/src/libFLAC/CMakeLists.txt:13 (check_cpu_arch_x64)"
+    directories:
+      source: "C:/Users/Conor/Desktop/GamesEngineering2Assignments/C00301460@setu.ie/Project/Games 3 Project Semester 2/Games 3 Project Semester 2/build/_deps/flac-build/CMakeFiles/CMakeTmp"
+      binary: "C:/Users/Conor/Desktop/GamesEngineering2Assignments/C00301460@setu.ie/Project/Games 3 Project Semester 2/Games 3 Project Semester 2/build/_deps/flac-build/CMakeFiles/CMakeTmp"
+    cmakeVariables:
+      CMAKE_CXX_STDLIB_MODULES_JSON: ""
+      CMAKE_C_FLAGS: "-Wall -Wextra -Wstrict-prototypes -Wmissing-prototypes -Waggregate-return -Wcast-align -Wnested-externs -Wshadow -Wundef -Wmissing-declarations -Winline "
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "C:/Users/Conor/Desktop/GamesEngineering2Assignments/C00301460@setu.ie/Project/Games 3 Project Semester 2/Games 3 Project Semester 2/build/_deps/sfml-src/cmake/Modules/;C:/Users/Conor/Desktop/GamesEngineering2Assignments/C00301460@setu.ie/Project/Games 3 Project Semester 2/Games 3 Project Semester 2/build/_deps/flac-src/cmake"
+      CMAKE_OSX_DEPLOYMENT_TARGET: "13.0"
+    buildResult:
+      variable: "HAVE_FLAC__CPU_X86_64"
+      cached: true
+      stdout: |
+        Change Dir: 'C:/Users/Conor/Desktop/GamesEngineering2Assignments/C00301460@setu.ie/Project/Games 3 Project Semester 2/Games 3 Project Semester 2/build/_deps/flac-build/CMakeFiles/CMakeTmp'
+        
+        Run Build Command(s): C:/msys64/ucrt64/bin/ninja.exe -v cmTC_b1b6c
+        [1/2] C:\\msys64\\ucrt64\\bin\\cc.exe   -Wall -Wextra -Wstrict-prototypes -Wmissing-prototypes -Waggregate-return -Wcast-align -Wnested-externs -Wshadow -Wundef -Wmissing-declarations -Winline -o CMakeFiles/cmTC_b1b6c.dir/CheckCPUArch.c.obj -c "C:/Users/Conor/Desktop/GamesEngineering2Assignments/C00301460@setu.ie/Project/Games 3 Project Semester 2/Games 3 Project Semester 2/build/_deps/flac-build/CMakeFiles/CMakeTmp/CheckCPUArch.c"
+        [2/2] C:\\WINDOWS\\system32\\cmd.exe /C "cd . && C:\\msys64\\ucrt64\\bin\\cc.exe -Wall -Wextra -Wstrict-prototypes -Wmissing-prototypes -Waggregate-return -Wcast-align -Wnested-externs -Wshadow -Wundef -Wmissing-declarations -Winline  CMakeFiles/cmTC_b1b6c.dir/CheckCPUArch.c.obj -o cmTC_b1b6c.exe -Wl,--out-implib,libcmTC_b1b6c.dll.a -Wl,--major-image-version,0,--minor-image-version,0  -lkernel32 -luser32 -lgdi32 -lwinspool -lshell32 -lole32 -loleaut32 -luuid -lcomdlg32 -ladvapi32 && cd ."
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "C:/msys64/ucrt64/share/cmake/Modules/Internal/CheckSourceCompiles.cmake:104 (try_compile)"
+      - "C:/msys64/ucrt64/share/cmake/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
+      - "C:/msys64/ucrt64/share/cmake/Modules/CheckCCompilerFlag.cmake:105 (cmake_check_compiler_flag)"
+      - "build/_deps/flac-src/src/libFLAC/CMakeLists.txt:101 (check_c_compiler_flag)"
+    checks:
+      - "Performing Test HAVE_ASSOC_MATH"
+    directories:
+      source: "C:/Users/Conor/Desktop/GamesEngineering2Assignments/C00301460@setu.ie/Project/Games 3 Project Semester 2/Games 3 Project Semester 2/build/CMakeFiles/CMakeScratch/TryCompile-spvnxm"
+      binary: "C:/Users/Conor/Desktop/GamesEngineering2Assignments/C00301460@setu.ie/Project/Games 3 Project Semester 2/Games 3 Project Semester 2/build/CMakeFiles/CMakeScratch/TryCompile-spvnxm"
+    cmakeVariables:
+      CMAKE_CXX_STDLIB_MODULES_JSON: ""
+      CMAKE_C_FLAGS: "-Wall -Wextra -Wstrict-prototypes -Wmissing-prototypes -Waggregate-return -Wcast-align -Wnested-externs -Wshadow -Wundef -Wmissing-declarations -Winline "
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "C:/Users/Conor/Desktop/GamesEngineering2Assignments/C00301460@setu.ie/Project/Games 3 Project Semester 2/Games 3 Project Semester 2/build/_deps/sfml-src/cmake/Modules/;C:/Users/Conor/Desktop/GamesEngineering2Assignments/C00301460@setu.ie/Project/Games 3 Project Semester 2/Games 3 Project Semester 2/build/_deps/flac-src/cmake"
+      CMAKE_OSX_DEPLOYMENT_TARGET: "13.0"
+    buildResult:
+      variable: "HAVE_ASSOC_MATH"
+      cached: true
+      stdout: |
+        Change Dir: 'C:/Users/Conor/Desktop/GamesEngineering2Assignments/C00301460@setu.ie/Project/Games 3 Project Semester 2/Games 3 Project Semester 2/build/CMakeFiles/CMakeScratch/TryCompile-spvnxm'
+        
+        Run Build Command(s): C:/msys64/ucrt64/bin/ninja.exe -v cmTC_9b6b6
+        [1/2] C:\\msys64\\ucrt64\\bin\\cc.exe -DHAVE_ASSOC_MATH  -Wall -Wextra -Wstrict-prototypes -Wmissing-prototypes -Waggregate-return -Wcast-align -Wnested-externs -Wshadow -Wundef -Wmissing-declarations -Winline     -fassociative-math -fno-signed-zeros -fno-trapping-math -freciprocal-math -o CMakeFiles/cmTC_9b6b6.dir/src.c.obj -c "C:/Users/Conor/Desktop/GamesEngineering2Assignments/C00301460@setu.ie/Project/Games 3 Project Semester 2/Games 3 Project Semester 2/build/CMakeFiles/CMakeScratch/TryCompile-spvnxm/src.c"
+        [2/2] C:\\WINDOWS\\system32\\cmd.exe /C "cd . && C:\\msys64\\ucrt64\\bin\\cc.exe -Wall -Wextra -Wstrict-prototypes -Wmissing-prototypes -Waggregate-return -Wcast-align -Wnested-externs -Wshadow -Wundef -Wmissing-declarations -Winline  CMakeFiles/cmTC_9b6b6.dir/src.c.obj -o cmTC_9b6b6.exe -Wl,--out-implib,libcmTC_9b6b6.dll.a -Wl,--major-image-version,0,--minor-image-version,0  -lm  -lkernel32 -luser32 -lgdi32 -lwinspool -lshell32 -lole32 -loleaut32 -luuid -lcomdlg32 -ladvapi32 && cd ."
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "C:/msys64/ucrt64/share/cmake/Modules/CheckFunctionExists.cmake:167 (try_compile)"
+      - "build/_deps/flac-src/microbench/CMakeLists.txt:6 (check_function_exists)"
+    checks:
+      - "Looking for clock_gettime"
+    directories:
+      source: "C:/Users/Conor/Desktop/GamesEngineering2Assignments/C00301460@setu.ie/Project/Games 3 Project Semester 2/Games 3 Project Semester 2/build/CMakeFiles/CMakeScratch/TryCompile-maiwus"
+      binary: "C:/Users/Conor/Desktop/GamesEngineering2Assignments/C00301460@setu.ie/Project/Games 3 Project Semester 2/Games 3 Project Semester 2/build/CMakeFiles/CMakeScratch/TryCompile-maiwus"
+    cmakeVariables:
+      CMAKE_CXX_STDLIB_MODULES_JSON: ""
+      CMAKE_C_FLAGS: "-Wall -Wextra -Wstrict-prototypes -Wmissing-prototypes -Waggregate-return -Wcast-align -Wnested-externs -Wshadow -Wundef -Wmissing-declarations -Winline "
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "C:/Users/Conor/Desktop/GamesEngineering2Assignments/C00301460@setu.ie/Project/Games 3 Project Semester 2/Games 3 Project Semester 2/build/_deps/sfml-src/cmake/Modules/;C:/Users/Conor/Desktop/GamesEngineering2Assignments/C00301460@setu.ie/Project/Games 3 Project Semester 2/Games 3 Project Semester 2/build/_deps/flac-src/cmake"
+      CMAKE_OSX_DEPLOYMENT_TARGET: "13.0"
+    buildResult:
+      variable: "HAVE_CLOCK_GETTIME"
+      cached: true
+      stdout: |
+        Change Dir: 'C:/Users/Conor/Desktop/GamesEngineering2Assignments/C00301460@setu.ie/Project/Games 3 Project Semester 2/Games 3 Project Semester 2/build/CMakeFiles/CMakeScratch/TryCompile-maiwus'
+        
+        Run Build Command(s): C:/msys64/ucrt64/bin/ninja.exe -v cmTC_7b312
+        [1/2] C:\\msys64\\ucrt64\\bin\\cc.exe   -Wall -Wextra -Wstrict-prototypes -Wmissing-prototypes -Waggregate-return -Wcast-align -Wnested-externs -Wshadow -Wundef -Wmissing-declarations -Winline  -DCHECK_FUNCTION_EXISTS=clock_gettime -o CMakeFiles/cmTC_7b312.dir/CheckFunctionExists.c.obj -c "C:/Users/Conor/Desktop/GamesEngineering2Assignments/C00301460@setu.ie/Project/Games 3 Project Semester 2/Games 3 Project Semester 2/build/CMakeFiles/CMakeScratch/TryCompile-maiwus/CheckFunctionExists.c"
+        [2/2] C:\\WINDOWS\\system32\\cmd.exe /C "cd . && C:\\msys64\\ucrt64\\bin\\cc.exe -Wall -Wextra -Wstrict-prototypes -Wmissing-prototypes -Waggregate-return -Wcast-align -Wnested-externs -Wshadow -Wundef -Wmissing-declarations -Winline  -DCHECK_FUNCTION_EXISTS=clock_gettime  CMakeFiles/cmTC_7b312.dir/CheckFunctionExists.c.obj -o cmTC_7b312.exe -Wl,--out-implib,libcmTC_7b312.dll.a -Wl,--major-image-version,0,--minor-image-version,0  -lrt  -lkernel32 -luser32 -lgdi32 -lwinspool -lshell32 -lole32 -loleaut32 -luuid -lcomdlg32 -ladvapi32 && cd ."
+        FAILED: [code=1] cmTC_7b312.exe 
+        C:\\WINDOWS\\system32\\cmd.exe /C "cd . && C:\\msys64\\ucrt64\\bin\\cc.exe -Wall -Wextra -Wstrict-prototypes -Wmissing-prototypes -Waggregate-return -Wcast-align -Wnested-externs -Wshadow -Wundef -Wmissing-declarations -Winline  -DCHECK_FUNCTION_EXISTS=clock_gettime  CMakeFiles/cmTC_7b312.dir/CheckFunctionExists.c.obj -o cmTC_7b312.exe -Wl,--out-implib,libcmTC_7b312.dll.a -Wl,--major-image-version,0,--minor-image-version,0  -lrt  -lkernel32 -luser32 -lgdi32 -lwinspool -lshell32 -lole32 -loleaut32 -luuid -lcomdlg32 -ladvapi32 && cd ."
+        C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/bin/ld.exe: cannot find -lrt: No such file or directory
+        collect2.exe: error: ld returned 1 exit status
+        ninja: build stopped: subcommand failed.
+        
+      exitCode: 1
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "C:/msys64/ucrt64/share/cmake/Modules/CheckLibraryExists.cmake:154 (try_compile)"
+      - "build/_deps/vorbis-src/CMakeLists.txt:62 (check_library_exists)"
+    checks:
+      - "Looking for floor in m"
+    directories:
+      source: "C:/Users/Conor/Desktop/GamesEngineering2Assignments/C00301460@setu.ie/Project/Games 3 Project Semester 2/Games 3 Project Semester 2/build/CMakeFiles/CMakeScratch/TryCompile-vhefzd"
+      binary: "C:/Users/Conor/Desktop/GamesEngineering2Assignments/C00301460@setu.ie/Project/Games 3 Project Semester 2/Games 3 Project Semester 2/build/CMakeFiles/CMakeScratch/TryCompile-vhefzd"
+    cmakeVariables:
+      CMAKE_CXX_STDLIB_MODULES_JSON: ""
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "C:/Users/Conor/Desktop/GamesEngineering2Assignments/C00301460@setu.ie/Project/Games 3 Project Semester 2/Games 3 Project Semester 2/build/_deps/sfml-src/cmake/Modules/;C:/Users/Conor/Desktop/GamesEngineering2Assignments/C00301460@setu.ie/Project/Games 3 Project Semester 2/Games 3 Project Semester 2/build/_deps/vorbis-src/cmake"
+      CMAKE_OSX_DEPLOYMENT_TARGET: "13.0"
+    buildResult:
+      variable: "HAVE_LIBM"
+      cached: true
+      stdout: |
+        Change Dir: 'C:/Users/Conor/Desktop/GamesEngineering2Assignments/C00301460@setu.ie/Project/Games 3 Project Semester 2/Games 3 Project Semester 2/build/CMakeFiles/CMakeScratch/TryCompile-vhefzd'
+        
+        Run Build Command(s): C:/msys64/ucrt64/bin/ninja.exe -v cmTC_77873
+        [1/2] C:\\msys64\\ucrt64\\bin\\cc.exe   -DCHECK_FUNCTION_EXISTS=floor -o CMakeFiles/cmTC_77873.dir/CheckFunctionExists.c.obj -c "C:/Users/Conor/Desktop/GamesEngineering2Assignments/C00301460@setu.ie/Project/Games 3 Project Semester 2/Games 3 Project Semester 2/build/CMakeFiles/CMakeScratch/TryCompile-vhefzd/CheckFunctionExists.c"
+        <command-line>: warning: conflicting types for built-in function 'floor'; expected 'double(double)' [-Wbuiltin-declaration-mismatch]
+        C:/Users/Conor/Desktop/GamesEngineering2Assignments/C00301460@setu.ie/Project/Games 3 Project Semester 2/Games 3 Project Semester 2/build/CMakeFiles/CMakeScratch/TryCompile-vhefzd/CheckFunctionExists.c:7:3: note: in expansion of macro 'CHECK_FUNCTION_EXISTS'
+            7 |   CHECK_FUNCTION_EXISTS(void);
+              |   ^~~~~~~~~~~~~~~~~~~~~
+        C:/Users/Conor/Desktop/GamesEngineering2Assignments/C00301460@setu.ie/Project/Games 3 Project Semester 2/Games 3 Project Semester 2/build/CMakeFiles/CMakeScratch/TryCompile-vhefzd/CheckFunctionExists.c:1:1: note: 'floor' is declared in header '<math.h>'
+          +++ |+#include <math.h>
+            1 | #ifdef CHECK_FUNCTION_EXISTS
+        [2/2] C:\\WINDOWS\\system32\\cmd.exe /C "cd . && C:\\msys64\\ucrt64\\bin\\cc.exe -DCHECK_FUNCTION_EXISTS=floor  CMakeFiles/cmTC_77873.dir/CheckFunctionExists.c.obj -o cmTC_77873.exe -Wl,--out-implib,libcmTC_77873.dll.a -Wl,--major-image-version,0,--minor-image-version,0  -lm  -lkernel32 -luser32 -lgdi32 -lwinspool -lshell32 -lole32 -loleaut32 -luuid -lcomdlg32 -ladvapi32 && cd ."
+        
+      exitCode: 0
+...

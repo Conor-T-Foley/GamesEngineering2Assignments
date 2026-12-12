@@ -15,16 +15,16 @@ FetchContent_Declare(
 )
 set(gtest_force_shared_crt ON CACHE BOOL "" FORCE)
 set(BUILD_SHARED_LIBS OFF)
-set(SFML_BUILD_AUDIO OFF)
+set(SFML_BUILD_AUDIO ON)
 set(SFML_BUILD_NETWORK OFF)
 set(CMAKE_POLICY_VERSION_MINIMUM 3.5)
 FetchContent_MakeAvailable(googletest SFML)
 
 enable_testing()
 
-add_library(golf STATIC Ball.cpp Ball.h Level.cpp Level.h Yaml.cpp Yaml.hpp)
+add_library(golf STATIC Ball.cpp Ball.h Level.cpp Level.h Yaml.cpp Yaml.hpp Player.cpp Player.h)
 target_include_directories(golf PUBLIC .)
-target_link_libraries(golf PUBLIC SFML::Graphics)
+target_link_libraries(golf PUBLIC SFML::Graphics SFML::Audio)
 
 add_executable(golf_tests test/golf_tests.cpp test/level_tests.cpp)
 target_link_libraries(golf_tests PRIVATE golf GTest::gtest_main)

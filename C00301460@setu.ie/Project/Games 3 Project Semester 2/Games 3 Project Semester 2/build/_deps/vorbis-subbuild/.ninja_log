@@ -1,0 +1,21 @@
+# ninja log v7
+1	56	8187886723854244	vorbis-populate-prefix/src/vorbis-populate-stamp/vorbis-populate-mkdir	f12387ab291143b0
+1	56	8187886723854244	C:/Users/Conor/Desktop/GamesEngineering2Assignments/C00301460@setu.ie/Project/Games 3 Project Semester 2/Games 3 Project Semester 2/build/_deps/vorbis-subbuild/vorbis-populate-prefix/src/vorbis-populate-stamp/vorbis-populate-mkdir	f12387ab291143b0
+57	4419	8187886767487851	vorbis-populate-prefix/src/vorbis-populate-stamp/vorbis-populate-download	98ea30a2b5d31fef
+57	4419	8187886767487851	C:/Users/Conor/Desktop/GamesEngineering2Assignments/C00301460@setu.ie/Project/Games 3 Project Semester 2/Games 3 Project Semester 2/build/_deps/vorbis-subbuild/vorbis-populate-prefix/src/vorbis-populate-stamp/vorbis-populate-download	98ea30a2b5d31fef
+4419	4656	8187886767527852	vorbis-populate-prefix/src/vorbis-populate-stamp/vorbis-populate-update	901e55070e2c4c91
+4419	4656	8187886767527852	C:/Users/Conor/Desktop/GamesEngineering2Assignments/C00301460@setu.ie/Project/Games 3 Project Semester 2/Games 3 Project Semester 2/build/_deps/vorbis-subbuild/vorbis-populate-prefix/src/vorbis-populate-stamp/vorbis-populate-update	901e55070e2c4c91
+4656	4717	8187886770461935	vorbis-populate-prefix/src/vorbis-populate-stamp/vorbis-populate-patch	8c3c25dd9a83405
+4656	4717	8187886770461935	C:/Users/Conor/Desktop/GamesEngineering2Assignments/C00301460@setu.ie/Project/Games 3 Project Semester 2/Games 3 Project Semester 2/build/_deps/vorbis-subbuild/vorbis-populate-prefix/src/vorbis-populate-stamp/vorbis-populate-patch	8c3c25dd9a83405
+4717	4769	8187886770987229	vorbis-populate-prefix/src/vorbis-populate-stamp/vorbis-populate-configure	b62b666e4c2240f7
+4717	4769	8187886770987229	C:/Users/Conor/Desktop/GamesEngineering2Assignments/C00301460@setu.ie/Project/Games 3 Project Semester 2/Games 3 Project Semester 2/build/_deps/vorbis-subbuild/vorbis-populate-prefix/src/vorbis-populate-stamp/vorbis-populate-configure	b62b666e4c2240f7
+4769	4822	8187886771518268	vorbis-populate-prefix/src/vorbis-populate-stamp/vorbis-populate-build	13c27d41be5a3401
+4769	4822	8187886771518268	C:/Users/Conor/Desktop/GamesEngineering2Assignments/C00301460@setu.ie/Project/Games 3 Project Semester 2/Games 3 Project Semester 2/build/_deps/vorbis-subbuild/vorbis-populate-prefix/src/vorbis-populate-stamp/vorbis-populate-build	13c27d41be5a3401
+4822	4875	8187886772043468	vorbis-populate-prefix/src/vorbis-populate-stamp/vorbis-populate-install	ab7f7caa1b3d78d
+4822	4875	8187886772043468	C:/Users/Conor/Desktop/GamesEngineering2Assignments/C00301460@setu.ie/Project/Games 3 Project Semester 2/Games 3 Project Semester 2/build/_deps/vorbis-subbuild/vorbis-populate-prefix/src/vorbis-populate-stamp/vorbis-populate-install	ab7f7caa1b3d78d
+4875	4927	8187886772568712	vorbis-populate-prefix/src/vorbis-populate-stamp/vorbis-populate-test	602ab68ffe2de227
+4875	4927	8187886772568712	C:/Users/Conor/Desktop/GamesEngineering2Assignments/C00301460@setu.ie/Project/Games 3 Project Semester 2/Games 3 Project Semester 2/build/_deps/vorbis-subbuild/vorbis-populate-prefix/src/vorbis-populate-stamp/vorbis-populate-test	602ab68ffe2de227
+4927	4997	8187886773259489	CMakeFiles/vorbis-populate-complete	c7ec82cc63930a87
+4927	4997	8187886773259489	vorbis-populate-prefix/src/vorbis-populate-stamp/vorbis-populate-done	c7ec82cc63930a87
+4927	4997	8187886773259489	C:/Users/Conor/Desktop/GamesEngineering2Assignments/C00301460@setu.ie/Project/Games 3 Project Semester 2/Games 3 Project Semester 2/build/_deps/vorbis-subbuild/CMakeFiles/vorbis-populate-complete	c7ec82cc63930a87
+4927	4997	8187886773259489	C:/Users/Conor/Desktop/GamesEngineering2Assignments/C00301460@setu.ie/Project/Games 3 Project Semester 2/Games 3 Project Semester 2/build/_deps/vorbis-subbuild/vorbis-populate-prefix/src/vorbis-populate-stamp/vorbis-populate-done	c7ec82cc63930a87
