@@ -134,7 +134,7 @@ void Ball::resetBall()
     bounceCount = 0;
     ballVelocity = { 0.0f, 0.0f };
     ballShape.setRadius(2.5f);
-    ballShape.setPosition(sf::Vector2f(950, 960));
+    ballShape.setPosition(resetPosition);
     height = 0.0f;
     heightVelocity = 0.0f;
 }
@@ -183,6 +183,11 @@ void Ball::setVisible(bool t_visible)
 bool Ball::isVisible()
 {
     return isBallVisible;
+}
+
+void Ball::setResetPosition(sf::Vector2f t_resetPosition)
+{
+    resetPosition = t_resetPosition;
 }
 
 

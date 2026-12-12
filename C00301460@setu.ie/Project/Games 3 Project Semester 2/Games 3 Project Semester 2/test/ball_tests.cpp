@@ -135,6 +135,8 @@ TEST(Ball, ResetBallReturnsTheBallToTheTeebox)
     Ball ball;
     ball.stopBallAtPosition({700.0f,700.0f});
 
+    ball.setResetPosition(teeBoxPos);
+
     ball.resetBall();
 
     EXPECT_FLOAT_EQ(teeBoxPos.x, ball.getPosition().x);

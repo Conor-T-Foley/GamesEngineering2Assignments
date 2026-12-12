@@ -403,6 +403,7 @@ void Game::loadLevel(const std::string& t_levelFilePath)
 {
 	gameLevel.loadLevelDataFromFile(t_levelFilePath);
 	player.placeBallAtPosition(gameLevel.getTeeBoxPosition());
+	player.getBall()->setResetPosition(gameLevel.getTeeBoxPosition());
 	player.setHolePosition(gameLevel.getHolePosition());
 	player.initialPositionAimpoint(gameLevel.getHolePosition());
 	player.resetShotsOnCurrentHole();

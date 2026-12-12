@@ -35,6 +35,8 @@ private:
 	float heightGravity = 600.0f;
 
 	bool isBallVisible = true;
+
+	sf::Vector2f resetPosition{950.0f, 960.0f};
 	
 public:
 
@@ -68,5 +70,7 @@ public:
 
 	void setVisible(bool t_visible);
 	bool isVisible();
+
+	void setResetPosition(sf::Vector2f t_resetPosition);
 };
 
