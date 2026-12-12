@@ -31,3 +31,21 @@ TEST(Ball, StopBallAtPositionStopsAndPlacesTheBall)
     EXPECT_FLOAT_EQ(990.0f, ball.getPosition().x);
     EXPECT_FLOAT_EQ(500.0f, ball.getPosition().y);
 }
+
+TEST(Ball, FullPowerShotLandsWhereExpected)
+{
+    Ball ball;
+
+    // maxBounces, bounceDampening, rollFriction, maxBounceHeight
+    BallPhysics driverPhysics{2, 0.25f, 0.99f, 150.0f};
+
+    ball.startShot(sf::Vector2f(990.0f, 600.0f), 1.0f, driverPhysics);
+
+    while (ball.isBallInFlight())
+    {
+        ball.updateBall(sf::seconds(1.0f / 60.0f));
+    }
+
+    EXPECT_FLOAT_EQ(990.0f, ball.getPosition().x);
+    EXPECT_FLOAT_EQ(600.0f, ball.getPosition().y);
+}
