@@ -39,6 +39,7 @@ TEST(Ball, FullPowerShotLandsWhereExpected)
     // maxBounces, bounceDampening, rollFriction, maxBounceHeight
     BallPhysics driverPhysics{2, 0.25f, 0.99f, 150.0f};
 
+    // Target, shotpower, physics
     ball.startShot(sf::Vector2f(990.0f, 600.0f), 1.0f, driverPhysics);
 
     while (ball.isBallInFlight())
@@ -48,4 +49,28 @@ TEST(Ball, FullPowerShotLandsWhereExpected)
 
     EXPECT_FLOAT_EQ(990.0f, ball.getPosition().x);
     EXPECT_FLOAT_EQ(600.0f, ball.getPosition().y);
+}
+
+TEST(Ball, MediumPowerShotLandsWhereExpected)
+{
+     Ball ball;
+
+    // maxBounces, bounceDampening, rollFriction, maxBounceHeight
+    BallPhysics driverPhysics{2, 0.25f, 0.99f, 150.0f};
+
+    // Target, shotpower, physics
+    ball.startShot(sf::Vector2f(990.0f, 600.0f), 0.6f, driverPhysics); 
+    // For shot power, anyting <0.5 is low power, >= 0.5 <= 0.8 is meduim and >0.8 is full power
+    // Formula for landing spot is targetAfterPower = start + (target - start) * power
+    // Ball start pos is (995, 980), the target is (990, 600), the power is 0.6
+    // The landing spot for this test should be (992,752)
+
+    while (ball.isBallInFlight())
+    {
+        ball.updateBall(sf::seconds(1.0f / 60.0f));
+    }
+
+    EXPECT_FLOAT_EQ(992.0f, ball.getPosition().x);
+    EXPECT_FLOAT_EQ(752.0f, ball.getPosition().y);
+
 }

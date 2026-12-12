@@ -1,7 +1,8 @@
 Sample_Test.Example 1 0.0084043
 Ball.Start_shot_makes_ball_move 1 0.061483
-Ball.StartShotMakesBallMove 5 0.0149875
+Ball.StartShotMakesBallMove 6 0.0107245
 Ball.stopBallAtPositionStopsAndPlacesTheBall 2 0.0374895
-Ball.StopBallAtPositionStopsAndPlacesTheBall 3 0.0253963
-Ball.FullPowerShotLandsWhereExpected 1 0.0771231
+Ball.StopBallAtPositionStopsAndPlacesTheBall 4 0.0190159
+Ball.FullPowerShotLandsWhereExpected 2 0.0309986
+Ball.MediumPowerShotLandsWhereExpected 1 0.0611015
 ---
