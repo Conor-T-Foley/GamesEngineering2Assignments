@@ -1,14 +1,15 @@
 Sample_Test.Example 1 0.0084043
 Ball.Start_shot_makes_ball_move 1 0.061483
-Ball.StartShotMakesBallMove 15 0.00453165
+Ball.StartShotMakesBallMove 16 0.00430427
 Ball.stopBallAtPositionStopsAndPlacesTheBall 2 0.0374895
-Ball.StopBallAtPositionStopsAndPlacesTheBall 13 0.00478903
-Ball.FullPowerShotLandsWhereExpected 11 0.00566849
-Ball.MediumPowerShotLandsWhereExpected 10 0.00765577
-Ball.LowPowerShotLandsWhereExpected 9 0.008582
+Ball.StopBallAtPositionStopsAndPlacesTheBall 14 0.00541256
+Ball.FullPowerShotLandsWhereExpected 12 0.00517503
+Ball.MediumPowerShotLandsWhereExpected 11 0.00695195
+Ball.LowPowerShotLandsWhereExpected 10 0.00612878
 Ball.DoesAZeroPowerShotStayInStartingPosition 0 0
-Ball.ZeroPowerShotStaysInStartingPosition 6 0.0104381
+Ball.ZeroPowerShotStaysInStartingPosition 7 0.00879591
 Sample.SampleTest 1 0.0642347
-Level.BallAtHoleCenterDetectedAsInHole 2 0.0844876
-Level.BallOnLipOfHoleDetectedAsInHole 1 0.232226
+Level.BallAtHoleCenterDetectedAsInHole 3 0.0510782
+Level.BallOnLipOfHoleDetectedAsInHole 2 0.0778857
+Level.BallMoreThan5pxFromCenterDoesntCountAsIn 1 0.156688
 ---
