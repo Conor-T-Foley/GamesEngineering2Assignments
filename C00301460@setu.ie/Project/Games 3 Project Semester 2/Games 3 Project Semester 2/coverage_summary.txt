@@ -1,0 +1,20 @@
+File 'C:/Users/Conor/Desktop/GamesEngineering2Assignments/C00301460@setu.ie/Project/Games 3 Project Semester 2/Games 3 Project Semester 2/Ball.cpp'
+Lines executed:85.19% of 108
+Branches executed:92.86% of 56
+Taken at least once:51.79% of 56
+Calls executed:91.23% of 57
+Creating 'Ball.cpp.gcov'
+--
+File 'C:/Users/Conor/Desktop/GamesEngineering2Assignments/C00301460@setu.ie/Project/Games 3 Project Semester 2/Games 3 Project Semester 2/Level.cpp'
+Lines executed:69.80% of 149
+Branches executed:91.34% of 508
+Taken at least once:47.24% of 508
+Calls executed:75.45% of 448
+Creating 'Level.cpp.gcov'
+--
+File 'C:/Users/Conor/Desktop/GamesEngineering2Assignments/C00301460@setu.ie/Project/Games 3 Project Semester 2/Games 3 Project Semester 2/Player.cpp'
+Lines executed:34.90% of 255
+Branches executed:43.45% of 290
+Taken at least once:22.41% of 290
+Calls executed:42.34% of 248
+Creating 'Player.cpp.gcov'
